@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:12:32.435838+08:00",
+  "generated_at": "2026-11-29T07:13:01.506576+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -109,7 +109,7 @@
       "_total_idr_from_log": 186882.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-11-29T07:12:01.406958+08:00"
+      "unrealized_at": "2026-11-29T07:13:01.504939+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.002896,
-          "value_usd": 0.352009,
-          "value_idr": 6466.75,
-          "unrealized_idr": -13513.27,
-          "unrealized_pct": -68.07
+          "price": 0.003021,
+          "value_usd": 0.367203,
+          "value_idr": 6745.88,
+          "unrealized_idr": -13234.14,
+          "unrealized_pct": -66.7
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,20 +142,20 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 59401.39,
-          "value_usd": 1.009824,
-          "value_idr": 18551.47,
-          "unrealized_idr": -1428.55,
-          "unrealized_pct": -4.69
+          "price": 59375.62,
+          "value_usd": 1.009386,
+          "value_idr": 18543.42,
+          "unrealized_idr": -1436.6,
+          "unrealized_pct": -4.73
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-11-29T06:11:36+07:00",
-      "unrealized_idr": -14941.82,
-      "unrealized_at": "2026-11-29T07:12:01.406958+08:00",
+      "updated": "2026-11-29T06:12:37+07:00",
+      "unrealized_idr": -14670.74,
+      "unrealized_at": "2026-11-29T07:13:01.504939+08:00",
       "usd_idr_used": 18370.999381291727
     },
     "pumpfun": {
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-11-29T06:12:25+07:00",
+      "updated": "2026-11-29T06:12:57+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -448,7 +448,7 @@
       "time": "2026-11-27T10:01:00+08:00"
     }
   ],
-  "news_at": "2026-11-29T07:12:32.435725+08:00",
+  "news_at": "2026-11-29T07:12:32.435396+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
