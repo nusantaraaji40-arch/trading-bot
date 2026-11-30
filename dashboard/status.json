@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:44:32.125427+08:00",
+  "generated_at": "2026-11-30T16:45:31.211636+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,7 +106,7 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 186155.0,
+      "_total_idr_from_log": 186125.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
       "unrealized_at": "2026-11-30T16:44:32.124664+08:00"
@@ -144,8 +144,8 @@
           "symbol": "BTCUSDT",
           "price": 59544.59,
           "value_usd": 1.012258,
-          "value_idr": 18623.48,
-          "unrealized_idr": -1356.54,
+          "value_idr": 18623.49,
+          "unrealized_idr": -1356.53,
           "unrealized_pct": -4.46
         }
       ],
@@ -153,10 +153,10 @@
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-11-30T15:44:05+07:00",
-      "unrealized_idr": -15019.09,
+      "updated": "2026-11-30T15:45:06+07:00",
+      "unrealized_idr": -15019.08,
       "unrealized_at": "2026-11-30T16:44:32.124664+08:00",
-      "usd_idr_used": 18397.953943327535
+      "usd_idr_used": 18397.96905336836
     },
     "pumpfun": {
       "baseline_sol": 0.02690429,
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-11-30T15:44:22+07:00"
+      "updated": "2026-11-30T15:45:24+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-11-30T15:44:01+07:00",
+      "updated": "2026-11-30T15:45:06+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,12 +217,12 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-11-30T15:44:27+07:00",
+      "updated": "2026-11-30T15:45:00+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
-      "updated": "2026-11-30T16:40:02.552741+08:00",
-      "fetched_at": "2026-11-30T16:40:02.552741+08:00",
+      "updated": "2026-11-30T16:45:01.695701+08:00",
+      "fetched_at": "2026-11-30T16:45:01.695701+08:00",
       "source": "Pluang MCP (portfolio_get_holdings + portfolio_get_wallet_balance)",
       "cash_idr": 113157.0,
       "cash_usd": 0.01,
@@ -230,22 +230,22 @@
       "realized_idr": 0,
       "total_deposited_idr": 500000,
       "trades_count": 7,
-      "usd_idr": 18397.953943327535,
+      "usd_idr": 18397.96905336836,
       "positions": [
         {
           "symbol": null,
           "name": null,
           "qty": 0.030159281,
           "entry": 97.814,
-          "price": 95.14,
-          "value_usd": 2.86935399434,
-          "pnl_usd": -0.080645917394,
-          "pnl_pct": -2.73,
+          "price": 95.27000000000001,
+          "value_usd": 2.87327470087,
+          "pnl_usd": -0.076725210864,
+          "pnl_pct": -2.6,
           "currency": "USD",
-          "entry_idr": 54273.96,
-          "value_idr": 52790.24,
-          "unrealized_idr": -1483.72,
-          "unrealized_pct": -2.73
+          "entry_idr": 54274.01,
+          "value_idr": 52862.42,
+          "unrealized_idr": -1411.59,
+          "unrealized_pct": -2.6
         },
         {
           "symbol": null,
@@ -257,8 +257,8 @@
           "pnl_usd": 0.0121308,
           "pnl_pct": 0.45,
           "currency": "USD",
-          "entry_idr": 49992.75,
-          "value_idr": 50215.93,
+          "entry_idr": 49992.79,
+          "value_idr": 50215.97,
           "unrealized_idr": 223.18,
           "unrealized_pct": 0.45
         },
@@ -272,8 +272,8 @@
           "pnl_usd": -0.0047614,
           "pnl_pct": -0.18,
           "currency": "USD",
-          "entry_idr": 49999.85,
-          "value_idr": 49912.25,
+          "entry_idr": 49999.89,
+          "value_idr": 49912.29,
           "unrealized_idr": -87.6,
           "unrealized_pct": -0.18
         },
@@ -287,8 +287,8 @@
           "pnl_usd": -0.0290068,
           "pnl_pct": -1.06,
           "currency": "USD",
-          "entry_idr": 50390.76,
-          "value_idr": 49857.09,
+          "entry_idr": 50390.8,
+          "value_idr": 49857.13,
           "unrealized_idr": -533.67,
           "unrealized_pct": -1.06
         },
@@ -302,8 +302,8 @@
           "pnl_usd": -0.054747,
           "pnl_pct": -2.0,
           "currency": "USD",
-          "entry_idr": 50417.6,
-          "value_idr": 49410.36,
+          "entry_idr": 50417.64,
+          "value_idr": 49410.4,
           "unrealized_idr": -1007.23,
           "unrealized_pct": -2.0
         },
@@ -312,15 +312,15 @@
           "name": null,
           "qty": 0.094041687,
           "entry": 28.498,
-          "price": 28.500000000000004,
-          "value_usd": 2.6801880795,
-          "pnl_usd": 0.000188083374,
-          "pnl_pct": 0.01,
+          "price": 28.520000000000003,
+          "value_usd": 2.68206891324,
+          "pnl_usd": 0.002068917114,
+          "pnl_pct": 0.08,
           "currency": "USD",
-          "entry_idr": 49306.52,
-          "value_idr": 49309.98,
-          "unrealized_idr": 3.46,
-          "unrealized_pct": 0.01
+          "entry_idr": 49306.56,
+          "value_idr": 49344.62,
+          "unrealized_idr": 38.06,
+          "unrealized_pct": 0.08
         },
         {
           "symbol": "AZN",
@@ -332,14 +332,14 @@
           "pnl_usd": -0.01259303436,
           "pnl_pct": -1.19,
           "currency": "USD",
-          "entry_idr": 19501.83,
-          "value_idr": 19270.14,
+          "entry_idr": 19501.85,
+          "value_idr": 19270.16,
           "unrealized_idr": -231.69,
           "unrealized_pct": -1.19
         }
       ],
-      "positions_value_idr": 320765.99,
-      "total_idr": 433922.99,
+      "positions_value_idr": 320872.99,
+      "total_idr": 434029.99,
       "wallets": {
         "IDR_CRYPTO_FUNDING": 113157,
         "IDR_CASH": 0,
@@ -348,12 +348,12 @@
         "USD_MARGIN": 0
       },
       "reported": {
-        "netAssetValueIdr": 320766.0,
-        "unrealisedPnLIdr": -799.0
+        "netAssetValueIdr": 320873.0,
+        "unrealisedPnLIdr": -692.0
       },
       "note": "AZN HOLD (TP +12% / SL -5%). Cash = IDR Crypto Funding (spendable IDR); USD cash separate.",
-      "unrealized_idr": -799.0,
-      "unrealized_at": "2026-11-30T16:40:02.552741+08:00"
+      "unrealized_idr": -692.0,
+      "unrealized_at": "2026-11-30T16:45:01.695701+08:00"
     }
   },
   "news": [
@@ -412,10 +412,10 @@
       "time": "2026-11-30T15:18:06+08:00"
     },
     {
-      "title": "Georgia woman gets $151K back after falling for fake cryptocurrency investment app - WSB-TV",
+      "title": "The humble Byron Airbnb at the centre of state’s biggest crypto bust - SMH.com.au",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNm9UQkdKVkpscUFkU3l5NFowcDVLaVd3S0hxUUMwNUtMZnlEZGl4NDZLY1hnZHZfb0JHbW94OWJzOWdnUEFsOHVycXdYWTMydm5Gcll3M2VCZnV0eGpmU1lVTlF6R0RuVllBalBxT3hXNm9FRnNhNjRHbFg4LWxTNUh4ZS10VmQwZU8xeVFXQzZfM2Y0by0yRUtPcExqTWoxS3dVWk9YSUtiV055dkR0UDc0dEhIaklVa2xDMkw5UFpLcHJqWEUzZUNtcEhUV1dnY2pNdNIB6AFBVV95cUxQRHoxU0hVTUtqQ3ZtaHFBZHlySXZRelAya0o5WjFfRWRselJuVHRrRjlDRktuS0J6YlBkOXVsX1ZfMUQtV2FVZl9hYmI0RnRaemVYejFTeTZWV01uN0stRmtyZHpjUmt1S0dWNVI1QXJrSlpadHk3b2ZNZjIzLTdEb1Etc0dtY1V1Q20wNEdFQWx4bkJZYmc2NGpRYUFDbm1pN2RUckRtVU1wMmJmODNrOEFZTnBVWnJNUHpISHV3b0pwazBURFZHSzltNm9zSVdrb1VyWmt1bEo4VTZKNVlybkNsSmpwRWJh?oc=5",
-      "time": "2026-11-30T06:38:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYWRSLVI0UkxnYmhOc2FDSmtic3pDRTV6dXlPZ19FaGM1Z0hPUU4zVlhvU0RqS3NlRV84MnJ6cUxIN2w1MGhRSDdqSnNEdEhLT2tzYzNCaDBqSFpoZ3ktWHYzV24wOVl1aHpLRFUyaEplTzlQTzFLRXFmSmstanN0QU5Fb2JkOHVlVnNqLWg5T3hoUkl4Z0pXdHRGSDR6aXJ2bzdZb0pwV2FRcEJRT3RfNHJsdXVfU3doanl2WHB6dkdyWFE?oc=5",
+      "time": "2026-11-29T10:45:00+08:00"
     },
     {
       "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates - CNBC",
@@ -448,7 +448,7 @@
       "time": "2026-11-29T08:54:12+08:00"
     }
   ],
-  "news_at": "2026-11-30T16:29:32.699734+08:00",
+  "news_at": "2026-11-30T16:45:02.250166+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
