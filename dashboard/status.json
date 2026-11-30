@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:52:01.522018+08:00",
+  "generated_at": "2026-11-30T12:52:32.568533+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -109,7 +109,7 @@
       "_total_idr_from_log": 187054.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-11-30T12:51:31.482118+08:00"
+      "unrealized_at": "2026-11-30T12:52:31.533059+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.002865,
-          "value_usd": 0.348241,
-          "value_idr": 6406.58,
-          "unrealized_idr": -13573.44,
-          "unrealized_pct": -68.42
+          "price": 0.002906,
+          "value_usd": 0.353224,
+          "value_idr": 6498.26,
+          "unrealized_idr": -13481.76,
+          "unrealized_pct": -67.96
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,10 +142,10 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 60323.78,
-          "value_usd": 1.025504,
-          "value_idr": 18866.19,
-          "unrealized_idr": -1113.83,
+          "price": 60327.23,
+          "value_usd": 1.025563,
+          "value_idr": 18867.27,
+          "unrealized_idr": -1112.75,
           "unrealized_pct": -3.21
         }
       ],
@@ -153,9 +153,9 @@
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-11-30T11:51:24+07:00",
-      "unrealized_idr": -14687.27,
-      "unrealized_at": "2026-11-30T12:51:31.482118+08:00",
+      "updated": "2026-11-30T11:52:25+07:00",
+      "unrealized_idr": -14594.51,
+      "unrealized_at": "2026-11-30T12:52:31.533059+08:00",
       "usd_idr_used": 18396.99237275759
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-11-30T11:51:39+07:00"
+      "updated": "2026-11-30T11:52:10+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-11-30T11:51:37+07:00",
+      "updated": "2026-11-30T11:52:09+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,7 +217,7 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-11-30T11:51:30+07:00",
+      "updated": "2026-11-30T11:52:03+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
@@ -358,6 +358,12 @@
   },
   "news": [
     {
+      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-11-30T12:44:54+08:00"
+    },
+    {
       "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -382,52 +388,40 @@
       "time": "2026-11-29T21:18:00+08:00"
     },
     {
-      "title": "AI agents can already move money — who is accountable when they get it wrong?",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-11-29T19:30:00+08:00"
-    },
-    {
       "title": "Trump-backed crypto token plunges by more than 50 percent overnight - The Washington Post",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
       "time": "2026-11-30T07:27:39+08:00"
     },
     {
-      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50% - CNBC",
+      "title": "Georgia woman gets $151K back after falling for fake cryptocurrency investment app - WSB-TV",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5",
-      "time": "2026-11-29T05:25:53+08:00"
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNm9UQkdKVkpscUFkU3l5NFowcDVLaVd3S0hxUUMwNUtMZnlEZGl4NDZLY1hnZHZfb0JHbW94OWJzOWdnUEFsOHVycXdYWTMydm5Gcll3M2VCZnV0eGpmU1lVTlF6R0RuVllBalBxT3hXNm9FRnNhNjRHbFg4LWxTNUh4ZS10VmQwZU8xeVFXQzZfM2Y0by0yRUtPcExqTWoxS3dVWk9YSUtiV055dkR0UDc0dEhIaklVa2xDMkw5UFpLcHJqWEUzZUNtcEhUV1dnY2pNdNIB6AFBVV95cUxQRHoxU0hVTUtqQ3ZtaHFBZHlySXZRelAya0o5WjFfRWRselJuVHRrRjlDRktuS0J6YlBkOXVsX1ZfMUQtV2FVZl9hYmI0RnRaemVYejFTeTZWV01uN0stRmtyZHpjUmt1S0dWNVI1QXJrSlpadHk3b2ZNZjIzLTdEb1Etc0dtY1V1Q20wNEdFQWx4bkJZYmc2NGpRYUFDbm1pN2RUckRtVU1wMmJmODNrOEFZTnBVWnJNUHpISHV3b0pwazBURFZHSzltNm9zSVdrb1VyWmt1bEo4VTZKNVlybkNsSmpwRWJh?oc=5",
+      "time": "2026-11-30T06:38:00+08:00"
     },
     {
-      "title": "Trump’s crypto collapses as billionaire former backer turns on project - Yahoo Finance",
+      "title": "States, cities move to ban cryptocurrency kiosks as scams mount - The Mighty 790 KFGO",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcENjSHNOOVZLTTdmalladmdpcHA0SGxTTnJQSy1vdXVsMk45N1JiR2pkZUhaaWlpY25OZk9xMFQ0M1o3VlNaakZYc0NMTG9mdG1oOGp0ZFFmN3JMTWx0MVhwMHVreFB2Q3NqaUhscUczR1RwUVZWMHEzd0l1U0R6cUFKTmxKcHo1NGI3aVFiNTNqZk5QZUotWjhXS2tjdEY5cGFiZ3B4UzYxQQ?oc=5",
-      "time": "2026-11-30T01:30:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1J2aDFHNFZoM2EtM1Q0aFhENmlJQklfaWVESVJfdmpCcnQxTlluTHJ2WFdzWGVJNk9Oc0pCUFNZVElrZWx5RXZHdU5HVjNlOVNpbWpUNDZXN1JiTnVEaU1XUmpUZ3RxY2dKV2ZsU3liT2VkLVNlSnpLUU1tWFhjUk95SVA1VXU1cXM5R2xTQTFGSEtzRkE?oc=5",
+      "time": "2026-11-30T03:16:48+08:00"
     },
     {
-      "title": "‘FTX Moment’—Donald Trump’s Crypto Empire Is Suddenly Crashing Down As ‘Death Spiral’ Fears Spark Bitcoin Price Crash Panic - Forbes",
+      "title": "FaceStealer Cryptocurrency Theft Scheme | Federal Bureau of Investigation - FBI (.gov)",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5",
-      "time": "2026-11-29T21:37:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb25Cbm9nTXo4TDlXNXo4bzd6NXZvOTVDSVhMSWNqZ2c0b25xZ3hob2o4Y2RxbXNVcjZWS2k0dHY3el9kekxBYThxdDBKWm1VT3NYRVdzRG44MFdhNS04UU0yMm0tdWhUbEZUcWFuTWM1Um5qQmlZcVJZSmpmOWxoWXd1VQ?oc=5",
+      "time": "2026-11-13T07:46:56+08:00"
     },
     {
-      "title": "Trump-backed cryptocurrency token drops half its value overnight - The Independent",
+      "title": "3 Cryptos That Could Double in 2027 Before Bitcoin Does - 24/7 Wall St.",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZHUwOVM4a21BX3dpRG1tUDlaSllnSUVUVTZ5NFlGb1dRbXVlcjNIRTV2cTV0YnZHR1VRSXYxdXdPSXRuRzd1X1J4aGU5Y0ZsaGZCOGJsUTI4TTZGdDJqdDFSb29lSEdGdTYxeHlHeGpjV3JFTDBrYWJKUnNDbjQyY0lnRDd5QjgzTnNRcUdxXzFYMmc4ZjllSg?oc=5",
-      "time": "2026-11-30T06:02:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2VoZkFxT2d3cmhPYzE0Y3BON0hXclN2ci1PNWtXOHBSY0FnUUJOZUZ5VFY2cXdXRXVPR3VWekg1TkNyd2c1eHpJQnBJRVZvSmJHbFpMNmJROE1BdzVQbHkwS3FFbkFVLXhZdmVRcVlybjRaeWFNN3IyUUJyWWI4ZHFOU0UxVFZ0Z29rSFdpaFJscm1RUlhhWmxTMTVRZ1kwb000UFU4Q096dGl3Qk1VcXc3Q0c?oc=5",
+      "time": "2026-11-30T07:43:00+08:00"
     },
     {
       "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week - Yahoo Finance",
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVjlPWm1xUzZ2R0E0X0VHNE9wX29WT2tQdGszeERpZ2NPUERoeEN4TEcxak1yZEpPQnllVFp1QlJ5SU5PVlNqTkFMRGlxVE9EYVFyYU5lRnJQVExFd09lZUtjUzdudkhrQTUwZGUwTEFWREFqeG1SNDVkYmxKZktKNVBVTHVzMkMtMi1RZXNvdzZRemVyU19uVTJ6czIyR0pnNXNjaG5meFpHZml5TzlBMFhSVjllWm8zY2ZwSHJrQ2RBeGJ5eUkyU19INGlMdUdyanlOT0REQjFheUZvUy14LV9Fbw?oc=5",
       "time": "2026-11-30T01:58:46+08:00"
-    },
-    {
-      "title": "US tech stocks rise in latest market swing - Financial Times",
-      "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTdCU2RLbHJwc2xuSTdlZ0QxelFBTGZyQ2VQdXpGRW4wcV9iTWJoQmdFbXhocEhRTmF6b1FVMmtnTktYSGJnY0tJaWlYT3BVVDBlZ3lDYW9hblp0ck03eUJoWWRlRFJuWFhEV3lqM24tQnhEeDdSLWQ3Q2ZvcTRUZW84Vlk?oc=5",
-      "time": "2026-11-28T04:08:09+08:00"
     },
     {
       "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates - CNBC",
@@ -442,13 +436,19 @@
       "time": "2026-11-28T06:10:11+08:00"
     },
     {
-      "title": "Trump’s Nvidia intervention has a cost for US stocks - Financial Times",
+      "title": "US tech stocks rise in latest market swing - Financial Times",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUjltZWJOXzNQRVU0WXZNN3VaLUN5OW9YVk9odVhDSlU2eVM5Q0QzUzltSG1rMVpyTDJrdlZCQVgxaW9tSlU2YVZhdUhKbExLeVg3NFRpZ1ItNTZ3ODQySkktdlY0WmFEd29BbHJJR0MwWllqMlVhUDhFdTJIU1ZsRmZ0MTE?oc=5",
-      "time": "2026-11-28T02:26:25+08:00"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTdCU2RLbHJwc2xuSTdlZ0QxelFBTGZyQ2VQdXpGRW4wcV9iTWJoQmdFbXhocEhRTmF6b1FVMmtnTktYSGJnY0tJaWlYT3BVVDBlZ3lDYW9hblp0ck03eUJoWWRlRFJuWFhEV3lqM24tQnhEeDdSLWQ3Q2ZvcTRUZW84Vlk?oc=5",
+      "time": "2026-11-28T04:08:09+08:00"
+    },
+    {
+      "title": "Nasdaq, NYSE to begin 23-hour US stock trading on December 6 | Hindustan Times - Hindustan Times",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS29LR3U4dzlKWlFrTEl5cTQ4SHp0ZGtPVW43WlFPUy1lbEgtckhTcTF3VERUcXpZZFJiaHFnTFM4SHdpSkRmLXdhN3pEWktXZXN2bmY5aFZxSWFCbTdyeTFWd3FrVVJEWHNTYWdkajZHNnM0WEhKc2RJTWt1MUFTN2JKRW9uQUZFNUo1ZkhmWlVmR3pnbGZVRHdMRTBTdy1Lanh0enB6VFhxZVFrdzBDejBYaV81NzV3N04yU0pac3VUTTJqWTFqNXJB0gHPAUFVX3lxTFAxZ0RKdjNMVFRyU3ZrZ2lSUWtuc0tseXRJd0VFODhDeFNybEFLZHVoTEsyVjFpeTNfeVE2U3EtNk13c1doTG5ZSnM1ZFRGVHVTeXFuSUg1bS0tS291d2ZsODg1Rl9Wd19HT2tVR1pxNGNKVTl3d3BUcnZxQnNBeG1jMFR1RE90NmNudTg4ejlBTjZibGNTendZZHVoQWJCamN2OWRVZFJHZWR4d3pYZFN0Zkd2azZUS3J6ZlJYVTFlWVFVb053d3U3SXZiN2ZkTQ?oc=5",
+      "time": "2026-11-29T08:54:12+08:00"
     }
   ],
-  "news_at": "2026-11-30T12:37:02.487682+08:00",
+  "news_at": "2026-11-30T12:52:32.568364+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
