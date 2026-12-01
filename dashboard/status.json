@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:05:01.683530+08:00",
+  "generated_at": "2026-12-02T05:05:32.514127+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,7 +106,7 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 189778.0,
+      "_total_idr_from_log": 189721.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
       "unrealized_at": "2026-12-02T05:05:01.682674+08:00"
@@ -153,10 +153,10 @@
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-02T04:04:13+07:00",
+      "updated": "2026-12-02T04:05:13+07:00",
       "unrealized_idr": -15287.26,
       "unrealized_at": "2026-12-02T05:05:01.682674+08:00",
-      "usd_idr_used": 18367.953174089394
+      "usd_idr_used": 18367.948953530842
     },
     "pumpfun": {
       "baseline_sol": 0.02690429,
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-02T04:04:56+07:00"
+      "updated": "2026-12-02T04:05:27+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-02T04:04:56+07:00",
+      "updated": "2026-12-02T04:05:28+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,12 +217,12 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-02T04:04:51+07:00",
+      "updated": "2026-12-02T04:05:23+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
-      "updated": "2026-12-02T04:55:01.992848+08:00",
-      "fetched_at": "2026-12-02T04:55:01.992848+08:00",
+      "updated": "2026-12-02T05:05:02.065793+08:00",
+      "fetched_at": "2026-12-02T05:05:02.065793+08:00",
       "source": "Pluang MCP (portfolio_get_holdings + portfolio_get_wallet_balance)",
       "cash_idr": 113157.0,
       "cash_usd": 0.01,
@@ -230,22 +230,22 @@
       "realized_idr": 0,
       "total_deposited_idr": 500000,
       "trades_count": 7,
-      "usd_idr": 18367.953174089394,
+      "usd_idr": 18367.948953530842,
       "positions": [
         {
           "symbol": null,
           "name": null,
           "qty": 0.030159281,
           "entry": 97.814,
-          "price": 111.47000000000001,
-          "value_usd": 3.36185505307,
-          "pnl_usd": 0.411855141336,
-          "pnl_pct": 13.96,
+          "price": 110.2,
+          "value_usd": 3.3235527662,
+          "pnl_usd": 0.373552854466,
+          "pnl_pct": 12.66,
           "currency": "USD",
-          "entry_idr": 54185.46,
-          "value_idr": 61750.4,
-          "unrealized_idr": 7564.94,
-          "unrealized_pct": 13.96
+          "entry_idr": 54185.45,
+          "value_idr": 61046.85,
+          "unrealized_idr": 6861.4,
+          "unrealized_pct": 12.66
         },
         {
           "symbol": null,
@@ -257,8 +257,8 @@
           "pnl_usd": -0.0016542,
           "pnl_pct": -0.06,
           "currency": "USD",
-          "entry_idr": 49911.22,
-          "value_idr": 49880.84,
+          "entry_idr": 49911.21,
+          "value_idr": 49880.83,
           "unrealized_idr": -30.38,
           "unrealized_pct": -0.06
         },
@@ -267,79 +267,79 @@
           "name": null,
           "qty": 0.0127,
           "entry": 215.664,
-          "price": 213.50000000000003,
-          "value_usd": 2.71145,
-          "pnl_usd": -0.0274828,
-          "pnl_pct": -1.0,
+          "price": 213.46000000000004,
+          "value_usd": 2.710942,
+          "pnl_usd": -0.0279908,
+          "pnl_pct": -1.02,
           "currency": "USD",
-          "entry_idr": 50308.59,
-          "value_idr": 49803.79,
-          "unrealized_idr": -504.8,
-          "unrealized_pct": -1.0
+          "entry_idr": 50308.58,
+          "value_idr": 49794.44,
+          "unrealized_idr": -514.13,
+          "unrealized_pct": -1.02
         },
         {
           "symbol": null,
           "name": null,
           "qty": 0.0179,
           "entry": 151.826,
-          "price": 149.73000000000002,
-          "value_usd": 2.680167,
-          "pnl_usd": -0.0375184,
-          "pnl_pct": -1.38,
+          "price": 149.70000000000002,
+          "value_usd": 2.67963,
+          "pnl_usd": -0.0380554,
+          "pnl_pct": -1.4,
           "currency": "USD",
-          "entry_idr": 49918.32,
-          "value_idr": 49229.18,
-          "unrealized_idr": -689.14,
-          "unrealized_pct": -1.38
+          "entry_idr": 49918.31,
+          "value_idr": 49219.31,
+          "unrealized_idr": -699.0,
+          "unrealized_pct": -1.4
         },
         {
           "symbol": null,
           "name": null,
           "qty": 0.094041687,
           "entry": 28.498,
-          "price": 28.32,
-          "value_usd": 2.66326057584,
-          "pnl_usd": -0.016739420286,
-          "pnl_pct": -0.62,
+          "price": 28.279999999999998,
+          "value_usd": 2.65949890836,
+          "pnl_usd": -0.020501087766,
+          "pnl_pct": -0.76,
           "currency": "USD",
-          "entry_idr": 49226.11,
-          "value_idr": 48918.65,
-          "unrealized_idr": -307.47,
-          "unrealized_pct": -0.62
+          "entry_idr": 49226.1,
+          "value_idr": 48849.54,
+          "unrealized_idr": -376.56,
+          "unrealized_pct": -0.76
         },
         {
           "symbol": null,
           "name": null,
           "qty": 0.02765,
           "entry": 99.11,
-          "price": 94.045,
-          "value_usd": 2.60034425,
-          "pnl_usd": -0.14004725,
-          "pnl_pct": -5.11,
+          "price": 94.02,
+          "value_usd": 2.599653,
+          "pnl_usd": -0.1407385,
+          "pnl_pct": -5.14,
           "currency": "USD",
-          "entry_idr": 50335.38,
-          "value_idr": 47763.0,
-          "unrealized_idr": -2572.38,
-          "unrealized_pct": -5.11
+          "entry_idr": 50335.37,
+          "value_idr": 47750.29,
+          "unrealized_idr": -2585.08,
+          "unrealized_pct": -5.14
         },
         {
           "symbol": "AZN",
           "name": "AstraZeneca plc",
           "qty": 0.005750244,
           "entry": 184.34,
-          "price": 181.87,
-          "value_usd": 1.04579687628,
-          "pnl_usd": -0.01420310268,
-          "pnl_pct": -1.34,
+          "price": 181.62,
+          "value_usd": 1.04435931528,
+          "pnl_usd": -0.01564066368,
+          "pnl_pct": -1.48,
           "currency": "USD",
           "entry_idr": 19470.03,
-          "value_idr": 19209.15,
-          "unrealized_idr": -260.88,
-          "unrealized_pct": -1.34
+          "value_idr": 19182.74,
+          "unrealized_idr": -287.29,
+          "unrealized_pct": -1.48
         }
       ],
-      "positions_value_idr": 326555.01,
-      "total_idr": 439712.01,
+      "positions_value_idr": 325724.0,
+      "total_idr": 438881.0,
       "wallets": {
         "IDR_CRYPTO_FUNDING": 113157,
         "IDR_CASH": 0,
@@ -348,12 +348,12 @@
         "USD_MARGIN": 0
       },
       "reported": {
-        "netAssetValueIdr": 326555.0,
-        "unrealisedPnLIdr": 4989.0
+        "netAssetValueIdr": 325724.0,
+        "unrealisedPnLIdr": 4158.0
       },
       "note": "AZN HOLD (TP +12% / SL -5%). Cash = IDR Crypto Funding (spendable IDR); USD cash separate.",
-      "unrealized_idr": 4989.0,
-      "unrealized_at": "2026-12-02T04:55:01.992848+08:00"
+      "unrealized_idr": 4158.0,
+      "unrealized_at": "2026-12-02T05:05:02.065793+08:00"
     }
   },
   "news": [
@@ -420,7 +420,7 @@
     {
       "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing - CNBC",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlc5OVJnN01QZVZYM3FST2R3NXF4U0Zva2pSaG9PWTZncFFIbmU4WFZINjBhRG16TVJ1V05lUzN1b2U0ZHJLX2lobURzVGV5cWtReGtDbVRNQno3eFJsRmtNM1JDYnJ3dlU0TGkxOXplVjZPNVFHVDRGVnhxQjhTYUVhUlYzTlZxSlJOZzhOZ3jSAZYBQVVfeXFMTjNVWHNHMFQ4d2x6ZVdoQkpiUmZ2S29nQ3ZueEo4M2ZLUjFSTTFRdmJUbVRYMml2Z3F6Y1R1X2txWGNCd1RXUVFITlAxX2dubjVoQ1M0R0pXOHV2NHdYdlg5eFl0bWJpOE9ybHVESmhIOGMyR2txUkYtOWd0Vkp4R3FxU3l2NkhPZWRjbXBFMUg1ZW91cE5R?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlc5OVJnN01QZVZYM3FST2R3NXF4U0Zva2pSaG9PWTZncFFIbmU4WFZINjBhRG16TVJ1V05lUzN1b2U0ZHJLX2lobURzVGV5cWtReGtDbVRNQno3eFJsRmtNM1JDYnJ3dlU0TGkxOXplVjZPNVFHVDRGVnhxQjhTYUVhUlYzTlZxSlJOZzhOZ3g?oc=5",
       "time": "2026-11-30T15:18:06+08:00"
     },
     {
@@ -448,16 +448,22 @@
       "time": "2026-12-01T10:58:12+08:00"
     },
     {
-      "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates - CNBC",
+      "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading: Live updates - CNBC",
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5",
       "time": "2026-12-02T00:55:37+08:00"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites - Yahoo Finance",
+      "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks - Reuters",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5",
-      "time": "2026-12-01T05:28:59+08:00"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
+      "time": "2026-12-01T07:51:41+08:00"
+    },
+    {
+      "title": "Stock market today: Dow rises, S&P 500 and Nasdaq jump for third day as Nvidia leads AI trade rebound - Yahoo Finance",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc0VlaFhVYy1sTGZNV2laSEg0Tm9nUTdyTkV2UDFjZXQ1S04yZ1A1MENrOEt2dVhGNzJWeU5QTS04T0FzZzFzbFpxMzlhUDljWGJsUVBWWVU5MzdVY1pUV2JrVWNKa282blgxcWFoQ0Q3cVI1amFtMFZ4MXRDanFZVXRhZW0tYzJ2WFR0MUhUTFdLRHRfTV8zWlUtOGFoRk5saW1sNmcxSUF1SW9qOURoQ0VTZ2FUdnhpR0dpeXBmb0ZhMnVtSE8wbVdmVFAxVC1rUGxRZ3oxTGZLSjlybEE?oc=5",
+      "time": "2026-12-02T05:01:06+08:00"
     },
     {
       "title": "BlackRock upgrades US stocks as AI adoption gains traction - Fox Business",
@@ -466,19 +472,13 @@
       "time": "2026-12-02T04:01:28+08:00"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rise as AI trade rebounds, Jensen Huang testifies in D.C. - Yahoo Finance",
+      "title": "US Futures Rally as Nvidia’s Surge Ripples Across the AI Complex - Bloomberg",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc0VlaFhVYy1sTGZNV2laSEg0Tm9nUTdyTkV2UDFjZXQ1S04yZ1A1MENrOEt2dVhGNzJWeU5QTS04T0FzZzFzbFpxMzlhUDljWGJsUVBWWVU5MzdVY1pUV2JrVWNKa282blgxcWFoQ0Q3cVI1amFtMFZ4MXRDanFZVXRhZW0tYzJ2WFR0MUhUTFdLRHRfTV8zWlUtOGFoRk5saW1sNmcxSUF1SW9qOURoQ0VTZ2FUdnhpR0dpeXBmb0ZhMnVtSE8wbVdmVFAxVC1rUGxRZ3oxTGZLSjlybEE?oc=5",
-      "time": "2026-12-02T04:26:00+08:00"
-    },
-    {
-      "title": "BlackRock Investment Institute upgrades US stocks for 2027 taking advantage of recent selloff - Reuters",
-      "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjg1XzBqTnIwYTV6NGpvQTBqWDdnRDRaVTFvZ0NSaXFxNHhSQnZEMXVub3BBaWZhR2VaVTVId2V0VE1WQnoxRnRnMDQ5MFZGU2YyeXVCc1JteWF3Ny1ub1dIU3BpOFBrS010M3dIdEhRZXctU3IzUTlfcERfVmx5ZVU0Mk9pX2xvUzlfZU1XdXhPQWJlS0xyTlgzYUNGYmF6?oc=5",
-      "time": "2026-12-01T21:59:55+08:00"
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVhzaGdvRDJVdENKMXctUU5iVTBQenZYZWtidG95TUNNczdRYWc5S2xkUklKM2tWeWR0cERJbXlsMVR2YllnMlhOeXNJUzBWSFA1NEZvZjVWLVo0V1hoeXo5UUZ5ZkdjV2U5OE54VmdaQWlsNkQ5dlhlbG54bDI3WW5pSDlMaVNQODMxMHM1UUtZSGdfUHpURjZhRzR2a1NOZDJHOVhTNFZEXzh2WEJ4S3BtZGU2QQ?oc=5",
+      "time": "2026-12-02T00:31:31+08:00"
     }
   ],
-  "news_at": "2026-12-02T04:50:05.323792+08:00",
+  "news_at": "2026-12-02T05:05:32.514001+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
