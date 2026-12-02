@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:00:01.964919+08:00",
+  "generated_at": "2026-12-03T02:00:32.603632+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 185854.0,
+      "_total_idr_from_log": 185734.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-03T01:59:31.320721+08:00"
+      "unrealized_at": "2026-12-03T02:00:31.829772+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.00243,
-          "value_usd": 0.295366,
-          "value_idr": 5440.94,
-          "unrealized_idr": -14539.08,
-          "unrealized_pct": -73.21
+          "price": 0.002435,
+          "value_usd": 0.295974,
+          "value_idr": 5452.14,
+          "unrealized_idr": -14527.88,
+          "unrealized_pct": -73.16
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,11 +142,11 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 59598.4,
-          "value_usd": 1.013173,
-          "value_idr": 18663.64,
-          "unrealized_idr": -1316.38,
-          "unrealized_pct": -4.38
+          "price": 59554.3,
+          "value_usd": 1.012423,
+          "value_idr": 18649.83,
+          "unrealized_idr": -1330.19,
+          "unrealized_pct": -4.45
         }
       ],
       "realized_idr": -6087.530147940009,
@@ -154,8 +154,8 @@
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
       "updated": "2026-12-03T00:59:47+07:00",
-      "unrealized_idr": -15855.46,
-      "unrealized_at": "2026-12-03T01:59:31.320721+08:00",
+      "unrealized_idr": -15858.07,
+      "unrealized_at": "2026-12-03T02:00:31.829772+08:00",
       "usd_idr_used": 18420.98793102068
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-03T00:59:32+07:00"
+      "updated": "2026-12-03T01:00:03+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-03T00:59:35+07:00",
+      "updated": "2026-12-03T01:00:07+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,12 +217,12 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-03T00:59:49+07:00",
+      "updated": "2026-12-03T01:00:21+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
       "_error": "stale_pluang_json",
-      "_age_seconds": 35398.299245,
+      "_age_seconds": 35428.129948,
       "_path": "/home/ubuntu/live-status/pluang.json"
     }
   },
@@ -258,6 +258,12 @@
       "time": "2026-12-02T22:00:00+08:00"
     },
     {
+      "title": "Frozen USD1 from Binance hack returned to exchange",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-12-03T01:41:57+08:00"
+    },
+    {
       "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -282,12 +288,6 @@
       "time": "2026-12-02T21:30:00+08:00"
     },
     {
-      "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-12-02T20:38:26+08:00"
-    },
-    {
       "title": "A Trump crypto token is in the red. Democrats are circling. - Politico",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc1hQdmtwcDl0ZkdzYnVQN1R4SDdrenRhZWhmVWdVc3N2TURnNlpKTTF1ZWxhbDFOZENhRGI0Y1VRX0NyUmpUUEh0Y2NsSW5EQnJCaVV2RXRpdmtwa2p4NkE3M2xibVdCc1hXbkJvek1tTzgtdFZFVURjY3oyZE5WVW1GTGZ4UEtXUnRkdl9BOURvS3hJ?oc=5",
@@ -300,16 +300,16 @@
       "time": "2026-12-02T11:45:00+08:00"
     },
     {
-      "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing - CNBC",
-      "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlc5OVJnN01QZVZYM3FST2R3NXF4U0Zva2pSaG9PWTZncFFIbmU4WFZINjBhRG16TVJ1V05lUzN1b2U0ZHJLX2lobURzVGV5cWtReGtDbVRNQno3eFJsRmtNM1JDYnJ3dlU0TGkxOXplVjZPNVFHVDRGVnhxQjhTYUVhUlYzTlZxSlJOZzhOZ3jSAZYBQVVfeXFMTjNVWHNHMFQ4d2x6ZVdoQkpiUmZ2S29nQ3ZueEo4M2ZLUjFSTTFRdmJUbVRYMml2Z3F6Y1R1X2txWGNCd1RXUVFITlAxX2dubjVoQ1M0R0pXOHV2NHdYdlg5eFl0bWJpOE9ybHVESmhIOGMyR2txUkYtOWd0Vkp4R3FxU3l2NkhPZWRjbXBFMUg1ZW91cE5R?oc=5",
-      "time": "2026-11-30T15:18:06+08:00"
-    },
-    {
       "title": "World Liberty Financial, the Trump family-backed cryptocurrency firm, struggles under pressure - Le Monde.fr",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaXBYRmFFdTZET2Y4azEtbE13eUI2d3BySUhqWlF3TU9QR285Vkhmc2I1cGxMcVBPaXlpMVlGNWU1LWR6Y2x1TDVyR3k5aUdfeDNEU1NsYzB1REsyeDNNTUNVeWluMzNDNkVUczdib0lZaEc1U3ZLNlZhbHNMbl9TX0JqS0FVdldnZE55UXh1emp2N0M1TmdpZ1BYN2RyRkNtQ0xFeVQ4MnUyTDJPcWpsOG0wVVVXUUVCOWNHaWE0MXc0ZUNNVXRCRXdPYjRmWnhDRzFRQnRFNmpwVHVZcHI3U2RDSTVMSzByMHBTcUdGUVpMaTQ?oc=5",
       "time": "2026-12-03T00:00:06+08:00"
+    },
+    {
+      "title": "‘House of cards’: Trump family empire takes a $982 million hit - SMH.com.au",
+      "source": "Google News · Kripto",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcFhTZjliM0tUbUFrVWFTdEEzOXpwZTczWXFwVlZDZzFPTl8wXzQ3NFVnOEx6eUlzTldxZVZPRVZ3MDgyR2tKZTFxQTRINXdQLURVYVp0bjZVd2ZVcUtnMC0wdHhIbWx0aWpscnI3WjNzX3Z1Y3JUVnM4WDZVdEJZY2ZLZWpUNGRUMW42ckZBSi1lLURfR2VQOXBfWlhGSktBc2owemIzSXQ2R1BkMTE0ekNjd09vdzZFYWtBNWtR?oc=5",
+      "time": "2026-12-02T16:10:00+08:00"
     },
     {
       "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now? - Yahoo Finance",
@@ -333,7 +333,7 @@
       "title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
-      "time": "2026-12-03T01:16:33+08:00"
+      "time": "2026-12-03T01:47:31+08:00"
     },
     {
       "title": "Nasdaq falls as AI recovery pauses; healthcare supports broader market - Reuters",
@@ -348,7 +348,7 @@
       "time": "2026-12-02T03:46:54+08:00"
     }
   ],
-  "news_at": "2026-12-03T01:45:02.465266+08:00",
+  "news_at": "2026-12-03T02:00:32.603504+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
