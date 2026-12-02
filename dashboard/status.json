@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:56:01.512433+08:00",
+  "generated_at": "2026-12-02T16:56:31.506800+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -109,7 +109,7 @@
       "_total_idr_from_log": 187175.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-02T16:55:31.300375+08:00"
+      "unrealized_at": "2026-12-02T16:56:31.506114+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.00255,
-          "value_usd": 0.309953,
-          "value_idr": 5709.63,
-          "unrealized_idr": -14270.39,
-          "unrealized_pct": -71.89
+          "price": 0.002559,
+          "value_usd": 0.311046,
+          "value_idr": 5729.78,
+          "unrealized_idr": -14250.24,
+          "unrealized_pct": -71.79
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,10 +142,10 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 60083.84,
-          "value_usd": 1.021425,
-          "value_idr": 18815.66,
-          "unrealized_idr": -1164.36,
+          "price": 60081.08,
+          "value_usd": 1.021378,
+          "value_idr": 18814.8,
+          "unrealized_idr": -1165.22,
           "unrealized_pct": -3.6
         }
       ],
@@ -154,8 +154,8 @@
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
       "updated": "2026-12-02T15:55:32+07:00",
-      "unrealized_idr": -15434.75,
-      "unrealized_at": "2026-12-02T16:55:31.300375+08:00",
+      "unrealized_idr": -15415.46,
+      "unrealized_at": "2026-12-02T16:56:31.506114+08:00",
       "usd_idr_used": 18420.98793102068
     },
     "pumpfun": {
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-02T15:55:29+07:00",
+      "updated": "2026-12-02T15:56:01+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,12 +217,12 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-02T15:55:35+07:00",
+      "updated": "2026-12-02T15:56:07+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
       "_error": "stale_pluang_json",
-      "_age_seconds": 2757.84658,
+      "_age_seconds": 2787.794952,
       "_path": "/home/ubuntu/live-status/pluang.json"
     }
   },
