@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:11:31.644120+08:00",
+  "generated_at": "2026-12-03T00:12:02.821845+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 185875.0,
+      "_total_idr_from_log": 185900.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-03T00:10:32.152946+08:00"
+      "unrealized_at": "2026-12-03T00:12:01.825574+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.00243,
-          "value_usd": 0.295366,
-          "value_idr": 5440.94,
-          "unrealized_idr": -14539.08,
-          "unrealized_pct": -73.21
+          "price": 0.002427,
+          "value_usd": 0.295002,
+          "value_idr": 5434.23,
+          "unrealized_idr": -14545.79,
+          "unrealized_pct": -73.24
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,20 +142,20 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 59809.72,
-          "value_usd": 1.016765,
-          "value_idr": 18729.82,
-          "unrealized_idr": -1250.2,
-          "unrealized_pct": -4.04
+          "price": 59776.92,
+          "value_usd": 1.016208,
+          "value_idr": 18719.55,
+          "unrealized_idr": -1260.47,
+          "unrealized_pct": -4.09
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-02T23:10:33+07:00",
-      "unrealized_idr": -15789.28,
-      "unrealized_at": "2026-12-03T00:10:32.152946+08:00",
+      "updated": "2026-12-02T23:11:33+07:00",
+      "unrealized_idr": -15806.26,
+      "unrealized_at": "2026-12-03T00:12:01.825574+08:00",
       "usd_idr_used": 18420.98793102068
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-02T23:11:17+07:00"
+      "updated": "2026-12-02T23:11:48+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-02T23:11:08+07:00",
+      "updated": "2026-12-02T23:11:40+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,16 +217,22 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-02T23:11:19+07:00",
+      "updated": "2026-12-02T23:11:51+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
       "_error": "stale_pluang_json",
-      "_age_seconds": 28887.978443,
+      "_age_seconds": 28918.110642,
       "_path": "/home/ubuntu/live-status/pluang.json"
     }
   },
   "news": [
+    {
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "time": "2026-12-03T00:00:00+08:00"
+    },
     {
       "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
       "source": "CoinDesk",
@@ -250,12 +256,6 @@
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
       "time": "2026-12-02T22:00:00+08:00"
-    },
-    {
-      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-      "time": "2026-12-02T21:45:23+08:00"
     },
     {
       "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
@@ -297,7 +297,7 @@
       "title": "The Trump Family’s Crypto Empire Just Took a $650 Million Hit - Bloomberg.com",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdzd5TGdrNF9qVlJyNDBEZS01M25oNGlyaWJxeUZKQ1pPVFlkWVBCX0Utek5fSG8wOUpyVF93Sk4yRk1ac1RrYnY3R2ZyMHBZT1dndng1eGJKaWFTOWtVZ0Njb0M5Tmd6MVRaMHBPVjJzcTBpSS12NHl3djNYVEhlcFA1cjNhYm9SLTN0N3JVMmFzV216U0Z6MHd3bWlJZE9PeDB5U1hOaldzMVJLV1JpZA?oc=5",
-      "time": "2026-12-02T11:45:00+08:00"
+      "time": "2026-12-02T07:34:46+08:00"
     },
     {
       "title": "‘House of cards’: Trump family empire takes a $982 million hit - SMH.com.au",
@@ -330,10 +330,10 @@
       "time": "2026-12-01T15:01:28+08:00"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as investors mourn Warren Buffett, AI rally comes under pressure - Yahoo Finance",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver as investors mourn Warren Buffett, AI rally comes under pressure - Yahoo Finance",
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM25tb1k4SW1JUDB3Z2FmaGI2RzFSQ2N4OU5zQTRuRHYtdm5RSE9OYVI1czg3aHFDQmdmN1RLNmhCLXB1R0l2WFA2WUNpcGZQMTk4UzVvNGtqeUdxWnJ4c3VXZDJRS3J0SmEwNFJHYWVIamtvRWgxSllOVG9qa2swS0NYajc0TjZyV291TmJMTDBKZW1Fb3FGXzl5N0kzTkNnRkU4NlFfUTJrUFhEMjN2NTFLeWZyRmVmSF8xcUN3?oc=5",
-      "time": "2026-12-02T23:38:18+08:00"
+      "time": "2026-12-02T22:02:35+08:00"
     },
     {
       "title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
@@ -342,13 +342,13 @@
       "time": "2026-12-02T22:33:44+08:00"
     },
     {
-      "title": "S&P 500 stalls as AI rebound loses steam, Fed in focus - Reuters",
+      "title": "U.S. Stocks Rise on Continued AI Strength - WSJ",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
-      "time": "2026-12-02T23:12:22+08:00"
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXZIS3BYYkNMOENvVkJxTEJhdU9UckptVUxXdU1vdHBQOVFYTjk0Vk9mMXRGMXFpR3NfMVZxZlU4MDRaMGt5Tk5EbEpDRzJhcE9KYV9yNXp3VlI0UUV3MjdQYUNRYUIyallmQ1c0bjZuR0NnY2VILXd3ZDJxVTlLWFBMMjdDeFU2ckJKSQ?oc=5",
+      "time": "2026-12-02T05:55:00+08:00"
     }
   ],
-  "news_at": "2026-12-02T23:56:32.753607+08:00",
+  "news_at": "2026-12-03T00:12:02.821660+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
