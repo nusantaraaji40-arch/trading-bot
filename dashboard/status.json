@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:17:01.991498+08:00",
+  "generated_at": "2026-12-03T00:17:32.017642+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -109,7 +109,7 @@
       "_total_idr_from_log": 185764.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-03T00:16:31.773103+08:00"
+      "unrealized_at": "2026-12-03T00:17:32.016879+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -142,11 +142,11 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 59737.54,
-          "value_usd": 1.015538,
-          "value_idr": 18707.22,
-          "unrealized_idr": -1272.8,
-          "unrealized_pct": -4.15
+          "price": 59709.84,
+          "value_usd": 1.015067,
+          "value_idr": 18698.54,
+          "unrealized_idr": -1281.48,
+          "unrealized_pct": -4.2
         }
       ],
       "realized_idr": -6087.530147940009,
@@ -154,8 +154,8 @@
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
       "updated": "2026-12-02T23:16:36+07:00",
-      "unrealized_idr": -15735.75,
-      "unrealized_at": "2026-12-03T00:16:31.773103+08:00",
+      "unrealized_idr": -15744.43,
+      "unrealized_at": "2026-12-03T00:17:32.016879+08:00",
       "usd_idr_used": 18420.98793102068
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-02T23:16:58+07:00"
+      "updated": "2026-12-02T23:17:29+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -217,12 +217,12 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-02T23:16:46+07:00",
+      "updated": "2026-12-02T23:17:18+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
       "_error": "stale_pluang_json",
-      "_age_seconds": 29218.32581,
+      "_age_seconds": 29248.308952,
       "_path": "/home/ubuntu/live-status/pluang.json"
     }
   },
