@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:40:01.620935+08:00",
+  "generated_at": "2026-12-02T15:40:32.459039+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -109,7 +109,7 @@
       "_total_idr_from_log": 186318.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-02T15:39:31.336302+08:00"
+      "unrealized_at": "2026-12-02T15:40:31.580485+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.002589,
-          "value_usd": 0.314693,
-          "value_idr": 5792.85,
-          "unrealized_idr": -14187.17,
-          "unrealized_pct": -71.46
+          "price": 0.002587,
+          "value_usd": 0.31445,
+          "value_idr": 5789.01,
+          "unrealized_idr": -14191.01,
+          "unrealized_pct": -71.48
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,11 +142,11 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 59864.91,
-          "value_usd": 1.017703,
-          "value_idr": 18733.83,
-          "unrealized_idr": -1246.19,
-          "unrealized_pct": -3.95
+          "price": 59881.9,
+          "value_usd": 1.017992,
+          "value_idr": 18741.21,
+          "unrealized_idr": -1238.81,
+          "unrealized_pct": -3.92
         }
       ],
       "realized_idr": -6087.530147940009,
@@ -154,9 +154,9 @@
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
       "updated": "2026-12-02T14:39:44+07:00",
-      "unrealized_idr": -15433.36,
-      "unrealized_at": "2026-12-02T15:39:31.336302+08:00",
-      "usd_idr_used": 18407.945801305137
+      "unrealized_idr": -15429.82,
+      "unrealized_at": "2026-12-02T15:40:31.580485+08:00",
+      "usd_idr_used": 18409.96977756511
     },
     "pumpfun": {
       "baseline_sol": 0.02690429,
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-02T14:39:39+07:00"
+      "updated": "2026-12-02T14:40:10+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-02T14:39:36+07:00",
+      "updated": "2026-12-02T14:40:08+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,12 +217,12 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-02T14:39:57+07:00",
+      "updated": "2026-12-02T14:40:29+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
-      "updated": "2026-12-02T15:35:03.444694+08:00",
-      "fetched_at": "2026-12-02T15:35:03.444694+08:00",
+      "updated": "2026-12-02T15:40:02.223886+08:00",
+      "fetched_at": "2026-12-02T15:40:02.223886+08:00",
       "source": "Pluang MCP (portfolio_get_holdings + portfolio_get_wallet_balance)",
       "cash_idr": 113157.0,
       "cash_usd": 0.01,
@@ -230,37 +230,37 @@
       "realized_idr": 0,
       "total_deposited_idr": 500000,
       "trades_count": 7,
-      "usd_idr": 18407.945801305137,
+      "usd_idr": 18409.96977756511,
       "positions": [
         {
           "symbol": "ANTx",
           "name": "Anthropic Tokenized Stock",
           "qty": 0.030159281,
           "entry": 97.814,
-          "price": 107.41000000000001,
-          "value_usd": 3.23940837221,
-          "pnl_usd": 0.289408460476,
-          "pnl_pct": 9.81,
+          "price": 107.19999999999999,
+          "value_usd": 3.2330749232,
+          "pnl_usd": 0.283075011466,
+          "pnl_pct": 9.6,
           "currency": "USD",
-          "entry_idr": 54303.44,
-          "value_idr": 59630.85,
-          "unrealized_idr": 5327.42,
-          "unrealized_pct": 9.81
+          "entry_idr": 54309.41,
+          "value_idr": 59520.81,
+          "unrealized_idr": 5211.4,
+          "unrealized_pct": 9.6
         },
         {
           "symbol": "CVX",
           "name": "Chevron Corp",
           "qty": 0.0127,
           "entry": 215.664,
-          "price": 215.16,
-          "value_usd": 2.732532,
-          "pnl_usd": -0.0064008,
-          "pnl_pct": -0.23,
+          "price": 215.18,
+          "value_usd": 2.732786,
+          "pnl_usd": -0.0061468,
+          "pnl_pct": -0.22,
           "currency": "USD",
-          "entry_idr": 50418.13,
-          "value_idr": 50300.3,
-          "unrealized_idr": -117.83,
-          "unrealized_pct": -0.23
+          "entry_idr": 50423.67,
+          "value_idr": 50310.51,
+          "unrealized_idr": -113.16,
+          "unrealized_pct": -0.22
         },
         {
           "symbol": "PHG",
@@ -272,9 +272,9 @@
           "pnl_usd": 0.0121308,
           "pnl_pct": 0.45,
           "currency": "USD",
-          "entry_idr": 50019.9,
-          "value_idr": 50243.2,
-          "unrealized_idr": 223.3,
+          "entry_idr": 50025.4,
+          "value_idr": 50248.72,
+          "unrealized_idr": 223.33,
           "unrealized_pct": 0.45
         },
         {
@@ -287,9 +287,9 @@
           "pnl_usd": -0.010156502196,
           "pnl_pct": -0.38,
           "currency": "USD",
-          "entry_idr": 49333.29,
-          "value_idr": 49146.33,
-          "unrealized_idr": -186.96,
+          "entry_idr": 49338.72,
+          "value_idr": 49151.74,
+          "unrealized_idr": -186.98,
           "unrealized_pct": -0.38
         },
         {
@@ -302,9 +302,9 @@
           "pnl_usd": -0.0505854,
           "pnl_pct": -1.86,
           "currency": "USD",
-          "entry_idr": 50027.01,
-          "value_idr": 49095.83,
-          "unrealized_idr": -931.17,
+          "entry_idr": 50032.51,
+          "value_idr": 49101.23,
+          "unrealized_idr": -931.28,
           "unrealized_pct": -1.86
         },
         {
@@ -312,15 +312,15 @@
           "name": "The Coca-Cola Co K",
           "qty": 0.02765,
           "entry": 99.11,
-          "price": 94.76,
-          "value_usd": 2.620114,
-          "pnl_usd": -0.1202775,
-          "pnl_pct": -4.39,
+          "price": 94.77,
+          "value_usd": 2.6203905,
+          "pnl_usd": -0.120001,
+          "pnl_pct": -4.38,
           "currency": "USD",
-          "entry_idr": 50444.98,
-          "value_idr": 48230.92,
-          "unrealized_idr": -2214.06,
-          "unrealized_pct": -4.39
+          "entry_idr": 50450.52,
+          "value_idr": 48241.31,
+          "unrealized_idr": -2209.21,
+          "unrealized_pct": -4.38
         },
         {
           "symbol": "AZN",
@@ -332,14 +332,14 @@
           "pnl_usd": -0.01460561976,
           "pnl_pct": -1.38,
           "currency": "USD",
-          "entry_idr": 19512.42,
-          "value_idr": 19243.56,
-          "unrealized_idr": -268.86,
+          "entry_idr": 19514.57,
+          "value_idr": 19245.68,
+          "unrealized_idr": -268.89,
           "unrealized_pct": -1.38
         }
       ],
-      "positions_value_idr": 325890.99,
-      "total_idr": 439047.99,
+      "positions_value_idr": 325820.0,
+      "total_idr": 438977.0,
       "wallets": {
         "IDR_CRYPTO_FUNDING": 113157,
         "IDR_CASH": 0,
@@ -348,12 +348,12 @@
         "USD_MARGIN": 0
       },
       "reported": {
-        "netAssetValueIdr": 325891.0,
-        "unrealisedPnLIdr": 4325.0
+        "netAssetValueIdr": 325820.0,
+        "unrealisedPnLIdr": 4254.0
       },
       "note": "AZN HOLD (TP +12% / SL -5%). Cash = IDR Crypto Funding (spendable IDR); USD cash separate.",
-      "unrealized_idr": 4325.0,
-      "unrealized_at": "2026-12-02T15:35:03.444694+08:00"
+      "unrealized_idr": 4254.0,
+      "unrealized_at": "2026-12-02T15:40:02.223886+08:00"
     }
   },
   "news": [
@@ -418,6 +418,12 @@
       "time": "2026-12-02T06:25:41+08:00"
     },
     {
+      "title": "Trump family’s flagship crypto firm rocked by token meltdown - CNN",
+      "source": "Google News · Kripto",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tSHFnSEgzRDBtQjNPZ1dWN1hTbjJhWHRGaHpMb3YzbU5zS0gwS0c4YXhUWm9mMzdod0FOcjJ0WERjLUFOclBzZHczU0FVWXBxaktIWmlWWE1lcTYwNnFENzRuWmxZZHVEdDRnZXRLY1BfZnV6UzdTMmp3a19MeGM?oc=5",
+      "time": "2026-12-01T18:00:15+08:00"
+    },
+    {
       "title": "A Trump crypto token is in the red. Democrats are circling. - Politico",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc1hQdmtwcDl0ZkdzYnVQN1R4SDdrenRhZWhmVWdVc3N2TURnNlpKTTF1ZWxhbDFOZENhRGI0Y1VRX0NyUmpUUEh0Y2NsSW5EQnJCaVV2RXRpdmtwa2p4NkE3M2xibVdCc1hXbkJvek1tTzgtdFZFVURjY3oyZE5WVW1GTGZ4UEtXUnRkdl9BOURvS3hJ?oc=5",
@@ -430,22 +436,16 @@
       "time": "2026-12-02T07:34:46+08:00"
     },
     {
-      "title": "Trump family’s flagship crypto firm rocked by token meltdown - CNN",
-      "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tSHFnSEgzRDBtQjNPZ1dWN1hTbjJhWHRGaHpMb3YzbU5zS0gwS0c4YXhUWm9mMzdod0FOcjJ0WERjLUFOclBzZHczU0FVWXBxaktIWmlWWE1lcTYwNnFENzRuWmxZZHVEdDRnZXRLY1BfZnV6UzdTMmp3a19MeGM?oc=5",
-      "time": "2026-12-01T18:00:15+08:00"
-    },
-    {
       "title": "Trump-backed World Liberty Financial's crypto token continues to slide Monday after weekend rout - CBS News",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTh2Sm1JNGlSRDdQbE9oRGFyMlFONDhzUGpkbFlIXzdhSW9wNGlva3N5S1ByTWJiR3dlRGxmc29vbUR1NlRmTW8tNjNJcmNwUDVJUTFXSmtma0FEZGxvWFlNQlU1R3hKb1VyZ09sbHA5X3dycG1jdmlGWkJrZTBlMlVMcWxaQQ?oc=5",
       "time": "2026-12-01T01:28:00+08:00"
     },
     {
-      "title": "Jamaica is preparing new stablecoin 'off-ramp' law - Reuters",
+      "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing - CNBC",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEF0NmNQcFNXNHVkcjRVQVlSVm01T2pYR2F6ZElkaVFEYVdieWNCdkJVYTFkaFJYMFRzSEVtUzBMX3R0Smx3bHpFTjdHWmFRTjc0ZUNhUV95ZzItbzNOT0FVbUNoclNhSTlQYUlKTzNETGZmMG5NU0xmcUhIcUtqRHhvcndCcURDWm5La2luT1lsZmswdkRyMGc4RUpvOF9uVUpr?oc=5",
-      "time": "2026-12-02T03:34:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlc5OVJnN01QZVZYM3FST2R3NXF4U0Zva2pSaG9PWTZncFFIbmU4WFZINjBhRG16TVJ1V05lUzN1b2U0ZHJLX2lobURzVGV5cWtReGtDbVRNQno3eFJsRmtNM1JDYnJ3dlU0TGkxOXplVjZPNVFHVDRGVnhxQjhTYUVhUlYzTlZxSlJOZzhOZ3jSAZYBQVVfeXFMTjNVWHNHMFQ4d2x6ZVdoQkpiUmZ2S29nQ3ZueEo4M2ZLUjFSTTFRdmJUbVRYMml2Z3F6Y1R1X2txWGNCd1RXUVFITlAxX2dubjVoQ1M0R0pXOHV2NHdYdlg5eFl0bWJpOE9ybHVESmhIOGMyR2txUkYtOWd0Vkp4R3FxU3l2NkhPZWRjbXBFMUg1ZW91cE5R?oc=5",
+      "time": "2026-11-30T15:18:06+08:00"
     },
     {
       "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading - CNBC",
@@ -478,7 +478,7 @@
       "time": "2026-12-01T21:59:55+08:00"
     }
   ],
-  "news_at": "2026-12-02T15:25:02.450224+08:00",
+  "news_at": "2026-12-02T15:40:32.458919+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
