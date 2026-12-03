@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:14:31.827059+08:00",
+  "generated_at": "2026-12-04T01:15:32.903015+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 177526.0,
+      "_total_idr_from_log": 177598.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-04T01:14:31.826393+08:00"
+      "unrealized_at": "2026-12-04T01:15:32.044119+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.001561,
-          "value_usd": 0.18974,
-          "value_idr": 3497.27,
-          "unrealized_idr": -16482.75,
-          "unrealized_pct": -82.79
+          "price": 0.001549,
+          "value_usd": 0.188281,
+          "value_idr": 3470.39,
+          "unrealized_idr": -16509.63,
+          "unrealized_pct": -82.92
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,21 +142,21 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 53762.14,
-          "value_usd": 0.913956,
-          "value_idr": 16846.01,
-          "unrealized_idr": -3134.01,
-          "unrealized_pct": -13.74
+          "price": 53858.74,
+          "value_usd": 0.915599,
+          "value_idr": 16876.28,
+          "unrealized_idr": -3103.74,
+          "unrealized_pct": -13.59
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-04T00:13:45+07:00",
-      "unrealized_idr": -19616.76,
-      "unrealized_at": "2026-12-04T01:14:31.826393+08:00",
-      "usd_idr_used": 18431.961286087288
+      "updated": "2026-12-04T00:14:46+07:00",
+      "unrealized_idr": -19613.37,
+      "unrealized_at": "2026-12-04T01:15:32.044119+08:00",
+      "usd_idr_used": 18431.964789343903
     },
     "pumpfun": {
       "baseline_sol": 0.02690429,
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-04T00:14:31+07:00"
+      "updated": "2026-12-04T00:15:02+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-04T00:14:03+07:00",
+      "updated": "2026-12-04T00:15:07+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,12 +217,12 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-04T00:14:28+07:00",
+      "updated": "2026-12-04T00:15:00+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
-      "updated": "2026-12-04T01:10:02.344723+08:00",
-      "fetched_at": "2026-12-04T01:10:02.344723+08:00",
+      "updated": "2026-12-04T01:15:02.477243+08:00",
+      "fetched_at": "2026-12-04T01:15:02.477243+08:00",
       "source": "Pluang MCP (portfolio_get_holdings + portfolio_get_wallet_balance)",
       "cash_idr": 113157.0,
       "cash_usd": 3.28,
@@ -230,7 +230,7 @@
       "realized_idr": 0,
       "total_deposited_idr": 500000,
       "trades_count": 6,
-      "usd_idr": 18431.961286087288,
+      "usd_idr": 18431.964789343903,
       "positions": [
         {
           "symbol": "SEZL",
@@ -242,8 +242,8 @@
           "pnl_usd": 0.0496546,
           "pnl_pct": 1.83,
           "currency": "USD",
-          "entry_idr": 50092.27,
-          "value_idr": 51007.5,
+          "entry_idr": 50092.28,
+          "value_idr": 51007.51,
           "unrealized_idr": 915.23,
           "unrealized_pct": 1.83
         },
@@ -252,79 +252,79 @@
           "name": "Koninklijke Philips NV",
           "qty": 0.0919,
           "entry": 29.568,
-          "price": 29.570000000000004,
-          "value_usd": 2.717483,
-          "pnl_usd": 0.0001838,
-          "pnl_pct": 0.01,
+          "price": 29.564999999999998,
+          "value_usd": 2.7170235,
+          "pnl_usd": -0.0002757,
+          "pnl_pct": -0.01,
           "currency": "USD",
-          "entry_idr": 50085.15,
-          "value_idr": 50088.54,
-          "unrealized_idr": 3.39,
-          "unrealized_pct": 0.01
+          "entry_idr": 50085.16,
+          "value_idr": 50080.08,
+          "unrealized_idr": -5.08,
+          "unrealized_pct": -0.01
         },
         {
           "symbol": "CVX",
           "name": "Chevron Corp",
           "qty": 0.0127,
           "entry": 215.664,
-          "price": 213.29,
-          "value_usd": 2.708783,
-          "pnl_usd": -0.0301498,
-          "pnl_pct": -1.1,
+          "price": 213.09000000000003,
+          "value_usd": 2.706243,
+          "pnl_usd": -0.0326898,
+          "pnl_pct": -1.19,
           "currency": "USD",
-          "entry_idr": 50483.9,
-          "value_idr": 49928.18,
-          "unrealized_idr": -555.72,
-          "unrealized_pct": -1.1
+          "entry_idr": 50483.91,
+          "value_idr": 49881.38,
+          "unrealized_idr": -602.54,
+          "unrealized_pct": -1.19
         },
         {
           "symbol": "PFE",
           "name": "Pfizer Inc",
           "qty": 0.094041687,
           "entry": 28.498,
-          "price": 28.14,
-          "value_usd": 2.64633307218,
-          "pnl_usd": -0.033666923946,
-          "pnl_pct": -1.26,
+          "price": 28.1,
+          "value_usd": 2.6425714047,
+          "pnl_usd": -0.037428591426,
+          "pnl_pct": -1.4,
           "currency": "USD",
-          "entry_idr": 49397.66,
-          "value_idr": 48777.11,
-          "unrealized_idr": -620.55,
-          "unrealized_pct": -1.26
+          "entry_idr": 49397.67,
+          "value_idr": 48707.78,
+          "unrealized_idr": -689.88,
+          "unrealized_pct": -1.4
         },
         {
           "symbol": "KO",
           "name": "The Coca-Cola Co K",
           "qty": 0.02765,
           "entry": 99.11,
-          "price": 94.485,
-          "value_usd": 2.61251025,
-          "pnl_usd": -0.12788125,
-          "pnl_pct": -4.67,
+          "price": 94.515,
+          "value_usd": 2.61333975,
+          "pnl_usd": -0.12705175,
+          "pnl_pct": -4.64,
           "currency": "USD",
-          "entry_idr": 50510.79,
-          "value_idr": 48153.69,
-          "unrealized_idr": -2357.1,
-          "unrealized_pct": -4.67
+          "entry_idr": 50510.8,
+          "value_idr": 48168.99,
+          "unrealized_idr": -2341.81,
+          "unrealized_pct": -4.64
         },
         {
           "symbol": "AZN",
           "name": "AstraZeneca plc",
           "qty": 0.005750244,
           "entry": 184.34,
-          "price": 186.35999999999999,
-          "value_usd": 1.07161547184,
-          "pnl_usd": 0.01161549288,
-          "pnl_pct": 1.1,
+          "price": 186.24000000000004,
+          "value_usd": 1.07092544256,
+          "pnl_usd": 0.0109254636,
+          "pnl_pct": 1.03,
           "currency": "USD",
           "entry_idr": 19537.88,
-          "value_idr": 19751.97,
-          "unrealized_idr": 214.1,
-          "unrealized_pct": 1.1
+          "value_idr": 19739.26,
+          "unrealized_idr": 201.38,
+          "unrealized_pct": 1.03
         }
       ],
-      "positions_value_idr": 267706.99,
-      "total_idr": 380863.99,
+      "positions_value_idr": 267585.0,
+      "total_idr": 380742.0,
       "wallets": {
         "IDR_CRYPTO_FUNDING": 113157,
         "IDR_CASH": 0,
@@ -333,15 +333,21 @@
         "USD_MARGIN": 0
       },
       "reported": {
-        "netAssetValueIdr": 267707.0,
-        "unrealisedPnLIdr": 82.0
+        "netAssetValueIdr": 267585.0,
+        "unrealisedPnLIdr": -39.0
       },
       "note": "AZN HOLD (TP +12% / SL -5%). Cash = IDR Crypto Funding (spendable IDR); USD cash separate.",
-      "unrealized_idr": 82.0,
-      "unrealized_at": "2026-12-04T01:10:02.344723+08:00"
+      "unrealized_idr": -39.0,
+      "unrealized_at": "2026-12-04T01:15:02.477243+08:00"
     }
   },
   "news": [
+    {
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "time": "2026-12-04T01:03:38+08:00"
+    },
     {
       "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
       "source": "CoinDesk",
@@ -367,10 +373,10 @@
       "time": "2026-12-03T22:00:00+08:00"
     },
     {
-      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-      "time": "2026-12-03T21:45:02+08:00"
+      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-12-04T00:54:43+08:00"
     },
     {
       "title": "Sky co-founder resigns as foundation director after liquidity crunch",
@@ -397,58 +403,46 @@
       "time": "2026-12-03T20:02:13+08:00"
     },
     {
-      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-12-03T19:23:21+08:00"
-    },
-    {
       "title": "Bitcoin drops 8% as quantum security worries grow - CNBC",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDN1a2pLRnBWaTRtOFlabEg3ZlFZdEVwT21tcGk5ajZSX1lVbjdpaG0tOFBrbjlNWHRaR2w4SkhXMmZkNDVxWEVXUDQtWm9Lb3RaMUYtREk5Z0lHUTFiV3h4akFkODFPQ2k5cTBaRXZxdGpTSlhwQlJHM0FMdTIzaUlQenjSAYoBQVVfeXFMTTR0Nm5HYkZxc0dlNHNTRWV4Y0I3UkNnbkNaS2lod2pXZGQzWWFpVkdnX0FZMy15RklZZTdpUWxOMk5XSFBsbkRGdk1IS0RjTkhzeTVaSHFoSFg2U2FCWmhaZ3owZjZweVk3MXFFY3YyZlhKMmlTdWZuY3ktODg5aFg3Y2Y1WU41bF93?oc=5",
       "time": "2026-12-03T18:19:36+08:00"
     },
     {
-      "title": "World Liberty Financial, the Trump family-backed cryptocurrency firm, struggles under pressure - Le Monde.fr",
+      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaXBYRmFFdTZET2Y4azEtbE13eUI2d3BySUhqWlF3TU9QR285Vkhmc2I1cGxMcVBPaXlpMVlGNWU1LWR6Y2x1TDVyR3k5aUdfeDNEU1NsYzB1REsyeDNNTUNVeWluMzNDNkVUczdib0lZaEc1U3ZLNlZhbHNMbl9TX0JqS0FVdldnZE55UXh1emp2N0M1TmdpZ1BYN2RyRkNtQ0xFeVQ4MnUyTDJPcWpsOG0wVVVXUUVCOWNHaWE0MXc0ZUNNVXRCRXdPYjRmWnhDRzFRQnRFNmpwVHVZcHI3U2RDSTVMSzByMHBTcUdGUVpMaTQ?oc=5",
-      "time": "2026-12-03T00:00:06+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+      "time": "2026-12-03T23:51:37+08:00"
     },
     {
-      "title": "November’s Top 10 ETFDb Articles Highlight Income, Energy, Cryptocurrency & More - ETF Database",
+      "title": "Bitcoin tumbles after cryptography upgrade warning - The Hill",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc256SmE5VWxwcE1GSjgtcE1GWVFOYmFJRHllVzB5R21iaUdsZm9TSnFXQ0ZKai1fdnBLaGRTYkhFUEpVYXR4ZW9qMWVuVGZwYW02VExLUk5hM3NrM0gzcF8yVHFka3JhYVY1ZUtIOVh0UTljdVNrX1VkN0lqNkNua1AtRXhxTzE1YkZlV1U3U2VmbjdKcnVz?oc=5",
-      "time": "2026-12-03T23:00:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEMxNWc2NDctLVE0WWxNVjVLbGpoZ1JLTDdadGxXWk5wTGlBUWFfRVZhU3gxZi1XZVVIajNYb1VDOENQLWMxTkN4c01pMXRGbjdHZHMzNjhGTDAyLVBLTl82OXVVOWYyVC1JWWFrOVB5OFEtVlF1UUZuQTVGV29fYlRVQzcxY0ZBWmpQU2g0QdIBlAFBVV95cUxNdlN3cDJYVnFuQ2czLXFoV3F2UkhXZWJVdGFVcE9kWE5wT1pIVVNpQUstYWlib1dTLUV4bGowM0xNY2FFclRlTzNqWERCQlhUY1AyMFgwOFhaQTZrelM1clFLdHpZQVp1a2trQ19DS2pOcUFIUElMTjVHTEFma1JGcnY1N0lRa0k4ZGFFYjgxTVZDZWpY?oc=5",
+      "time": "2026-12-03T23:16:00+08:00"
     },
     {
-      "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings - Investor's Business Daily",
+      "title": "Bitcoin dips 13%, cryptocurrency shares tumble after AI giants' encryption warning - DW.com",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa0t2blRHQXhJbEh1cFJJbnUzM01NSFVtZUF4WDRDcUo4b1ZvbGMwVm02T0J1SUI1dnZPMTctRERBX0lTZ2sxMDN5ZEgwbnAyUVdBOEt4dExkNWxnUUxHdU9ET3pCd29malJteXZYZjNYOFJIWDZNMGxBMWRYdXJVakNFSnBOQ2E5Y3lLSXFlZFl4X21iOVl1aXg0eC1TdUlMLW11U2dhSy1jLXdBU09WR2IxZDAtZ09Zam5nQnVvcWc3RmFQNmtqc1BwMl9MRkdtQkFJ?oc=5",
-      "time": "2026-12-03T22:30:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhlWGJWLW0xek1vR2txVTF4ang2aFVnRDgwaXg3MExMZWNmWnJ1OTQ5TTI1RzVsYTdQVFpBSHpWbUdVLXFQUmZETGlkRDZtX1hQWkhza3Nad1NPSVhublhiaGNhTXRNQ2RqZXRycVNUUkwwVHVsb0s5VFh3dk55cEFaSnBMeDl6aFFPRmJOSWFJaldSMkVCLXlhNTfSAZwBQVVfeXFMTmlLNmN6MWVnYnlsbVJ6TzlRT09vdXkxUDA3RlBSSG96Z2YyemhxYUhmRjV0Y2FhbVAwTHdaTlM4d2hSQTRPS0hEalZGNThNckVELWx2YzJsekh6NzNDWHBWX2pVZXBTNi1lenJHTGs2Wms3X1VXdm5KMDRqa3pFYXYxU2hVQTlEZEl6SnhpYmZYVkFqU1F1ekpNTFFS?oc=5",
+      "time": "2026-12-03T21:46:51+08:00"
     },
     {
-      "title": "Cathie Wood Predicts This Cryptocurrency Could Soar 1,900% From Here - The Motley Fool",
+      "title": "Bitcoin Prices Fall After Quantum Computing Warnings - PYMNTS.com",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbExlRkZ4bE9xWUxseG0taDVtQ0tNRlVERjZmZVVjcjlHVlBSNnJ2dG5kWE5BNlFzdW9hMVhMclVFRmEwQ0dVYW15a21pcjJNcHBSX1UtYjBjbTBKZi1DME1QNi10S2lMVHNNVkR6SXFTenFxQ3FMMlNVWmV2YmdPbE8zd1ZKX2FrUU9zWmdGaWhERUl5djZNOFRyaUppdHIzOE9vSmtXcGtodw?oc=5",
-      "time": "2026-12-03T18:00:02+08:00"
-    },
-    {
-      "title": "Bitcoin is crashing, cybersecurity stocks are soaring, Jensen Huang is under fire — and Wall Street is getting spooked by a chilling warning - Yahoo Finance",
-      "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUjhOMkJtX1dXQkFTVEd4LWhLN0FiaWJLU01NNUtxLWc1VloyRlJjcHBnQ0VwSE1MZjJLcnIzRmdzSExCVGpwSXpHWmUwUl9MbjdjaU5aNGx4TXN4aFRBWEJzWm95MUk4Mmg0alQ1Yk84LXBjQ2FuZk1Wa1ZXY2dBblVYaVpCUEFKVlBUb2lBR2NycXpiUmFYXzZiVTlPTTVERG1ieXUxUVdrMzJaemVpRmJpRDZmcFRxUXpPTXFtRW1CdnpnaEYxZ3N0RVliaDZ5UUs0dkdCZ3g1aDBPSlFUOHQwVnhJOHBBU1VZLW5RSlozUDFlZUVxMWhZN0l5VFI2WFJsZG1vblVmdDBiUmRpMzVHcTNpd0VjNTFRM203Yw?oc=5",
-      "time": "2026-12-03T23:34:09+08:00"
-    },
-    {
-      "title": "S&P 500 fights higher, shaking off Nvidia pressure and encryption security scare: Live updates - CNBC",
-      "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94M1U2bG1TcHVwRmV0YTJJRFloN0ZoQmtoQ3VDenpteU5ERDBfS0NEZmZ1UmlxTVJoOVVfWW5KQ1NiSmpvWm1pM2FlcC0wQmlBY1lSYkF3TGt6YWhrSHBBZWlKdHBtQ2FsT0VlSDB5V1VZNk1JZVZr0gF8QVVfeXFMUDRTVWhyMk16czNibnNSdjVQcjNvUDBtZHZWZURCVVpJSnY4b2tyZ0g1My16dTlkUXlBakFZdTBqdmE5dkhjNGJ3LVZvVzJZTTY4OE5lcXpLME9Da2ZtbUZ0NG1LSExMbHBCeWN5ekgtU1g1VGZRRFpvOXpsTA?oc=5",
-      "time": "2026-12-03T23:08:45+08:00"
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJSaEY1S3NKX3RhU3hjdzR4UzFGX3k2YmJHOHhXTUluN3BxYlE4dXAyQV9YWTN1N3drNVloOVg0VVlBZy1JcGhSTDAwcmdyWEpRUWhIZzFkdEQyYlBmb3B6cHAwd3kzaUgwU0ZvMzVrVjFONjQ3Y3M1SjJFRVJNaXJtU0owOUdacTQwSHdkN3dPcGxGQmpHZEdPRzQ?oc=5",
+      "time": "2026-12-03T23:31:20+08:00"
     },
     {
       "title": "Wall St falls as investors focus on Nvidia CEO Huang's Senate hearing - Reuters",
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
       "time": "2026-12-03T23:16:36+08:00"
+    },
+    {
+      "title": "Bitcoin is crashing, cybersecurity stocks are soaring, Jensen Huang is under fire — and Wall Street is getting spooked by a chilling warning - Yahoo Finance",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUjhOMkJtX1dXQkFTVEd4LWhLN0FiaWJLU01NNUtxLWc1VloyRlJjcHBnQ0VwSE1MZjJLcnIzRmdzSExCVGpwSXpHWmUwUl9MbjdjaU5aNGx4TXN4aFRBWEJzWm95MUk4Mmg0alQ1Yk84LXBjQ2FuZk1Wa1ZXY2dBblVYaVpCUEFKVlBUb2lBR2NycXpiUmFYXzZiVTlPTTVERG1ieXUxUVdrMzJaemVpRmJpRDZmcFRxUXpPTXFtRW1CdnpnaEYxZ3N0RVliaDZ5UUs0dkdCZ3g1aDBPSlFUOHQwVnhJOHBBU1VZLW5RSlozUDFlZUVxMWhZN0l5VFI2WFJsZG1vblVmdDBiUmRpMzVHcTNpd0VjNTFRM203Yw?oc=5",
+      "time": "2026-12-03T23:34:09+08:00"
     },
     {
       "title": "US emergency oil stockpile plunges to lows not seen since 1982 - CNN",
@@ -461,9 +455,15 @@
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTjI5QnczNzNySXFXWWlPUFVmcV94amFjNUwzbTYzcXdSZDZSVzc5ZUVLaEZCei1BOWtvMFBoWndJcEtOenRDeHF6b1Fkc3dhOWI5UUllQXJUUFEwQ2tEMjdVV3RvVXVGTm81UXlldmhIWjlSbGF3NUxXeXhNOGxrOUVFRTZ1YUZl?oc=5",
       "time": "2026-12-03T05:45:00+08:00"
+    },
+    {
+      "title": "Charts Point to a Tough Road for US Stocks Rebound - Bloomberg.com",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUWN4MzFXZnRGR2tEejNZQzlBLTB1MnBkY2xlQlRfemkwaWpUVmNScERkOXB6eF9USXF4SGpCNUlRRUZiTTlsM09Ua1V0SmI0aGQ4NDRaMG9PMjVBY19KdW0zV2pWVDVheTE3eG53enl1MUJRZnJPT09DWFpSdnlDMWlPMUd4c0VoSFJ2cVNfcmlHTW1kTUwyNnFQb0pUNjg1c25yOU9kOA?oc=5",
+      "time": "2026-12-03T23:24:19+08:00"
     }
   ],
-  "news_at": "2026-12-04T01:00:06.434244+08:00",
+  "news_at": "2026-12-04T01:15:32.902908+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
