@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:47:01.579094+08:00",
+  "generated_at": "2026-12-03T10:47:32.753416+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 184878.0,
+      "_total_idr_from_log": 184955.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-03T10:46:31.463126+08:00"
+      "unrealized_at": "2026-12-03T10:47:31.643869+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.001936,
-          "value_usd": 0.235321,
-          "value_idr": 4334.84,
-          "unrealized_idr": -15645.18,
-          "unrealized_pct": -78.66
+          "price": 0.001935,
+          "value_usd": 0.235199,
+          "value_idr": 4332.6,
+          "unrealized_idr": -15647.42,
+          "unrealized_pct": -78.67
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,20 +142,20 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 59353.43,
-          "value_usd": 1.009008,
-          "value_idr": 18586.93,
-          "unrealized_idr": -1393.09,
-          "unrealized_pct": -4.77
+          "price": 59378.44,
+          "value_usd": 1.009433,
+          "value_idr": 18594.76,
+          "unrealized_idr": -1385.26,
+          "unrealized_pct": -4.73
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-03T09:46:09+07:00",
-      "unrealized_idr": -17038.27,
-      "unrealized_at": "2026-12-03T10:46:31.463126+08:00",
+      "updated": "2026-12-03T09:47:10+07:00",
+      "unrealized_idr": -17032.68,
+      "unrealized_at": "2026-12-03T10:47:31.643869+08:00",
       "usd_idr_used": 18420.98793102068
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-03T09:46:35+07:00"
+      "updated": "2026-12-03T09:47:05+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-03T09:46:36+07:00",
+      "updated": "2026-12-03T09:47:07+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,12 +217,12 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-03T09:46:40+07:00",
+      "updated": "2026-12-03T09:47:12+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
       "_error": "stale_pluang_json",
-      "_age_seconds": 67017.913424,
+      "_age_seconds": 67047.903637,
       "_path": "/home/ubuntu/live-status/pluang.json"
     }
   },
@@ -318,10 +318,22 @@
       "time": "2026-11-30T21:49:00+08:00"
     },
     {
-      "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink - Yahoo Finance",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites - Yahoo Finance",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmJpNGp1ZUpSZnlMM3NNZk83QkJIUkNubk1JaEVDZl9HeEFzT0d6X05IZEo5QXpadV9KM2I4d1I4OHJHR1Q5amZnblhmNTVyNGFvSzNOZGtaWGhRYmd4b2dsQkp6NjNiVEFmMEtxWm5uMWtKRWkwdUV0YVpENWRFbVgyX0ozTFJDdUFVajNyQmliWWViWFJYcTlkbF9BemVURHU5eUNwYjdQSG4yV19rY2VUSXpHdlhmSEZBYWd5ZXU?oc=5",
-      "time": "2026-12-03T06:54:54+08:00"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5",
+      "time": "2026-12-01T05:28:59+08:00"
+    },
+    {
+      "title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
+      "time": "2026-12-03T05:24:18+08:00"
+    },
+    {
+      "title": "U.S. Stocks Rise on Continued AI Strength - WSJ",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXZIS3BYYkNMOENvVkJxTEJhdU9UckptVUxXdU1vdHBQOVFYTjk0Vk9mMXRGMXFpR3NfMVZxZlU4MDRaMGt5Tk5EbEpDRzJhcE9KYV9yNXp3VlI0UUV3MjdQYUNRYUIyallmQ1c0bjZuR0NnY2VILXd3ZDJxVTlLWFBMMjdDeFU2ckJKSQ?oc=5",
+      "time": "2026-12-02T05:55:00+08:00"
     },
     {
       "title": "What 23-hour trading of US stocks means for European investors - Euronews.com",
@@ -334,21 +346,9 @@
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ra2ZIVTR0SmljNV8wcHNMZXJ2SDFSQzZ1eU0tRi1oZjVaVVRwWnF2NkQxQmVhT0ZlUlpGQXNhMEV2NVJ4T3BaMENnQnkzMG5zYlNQN2Z3ei1TTVlpT2xuN0sxTFV3YW0tRG8zNGVvZXFLaml0?oc=5",
       "time": "2026-12-03T01:53:51+08:00"
-    },
-    {
-      "title": "Stocks making the biggest moves Wednesday: Salesforce, Five Below, American Eagle, Netskope & more - CNBC",
-      "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0kwNU92UHh0TnRQTWZLTmNMMzF3UEFIWFBIRkM0cFV2ZktPbzljZnAxTmt5STM1X0x0T3RIQmtLdVpkeFA4T3ZFVkYyelZJR3Q1cGdfVlVUNjdUeldNMHBIMk9uOU81SXREYm8zU25PdVpHUEdUQnFGLUFCdDNmbnNmdUvSAYoBQVVfeXFMUHpQcVVoV0NuREtNV2VRU3Y3c18yQ284NzNPOFh6cnYwNXFobE9UQlhMQ2FwdVNHVjZVdzFTUWNNN1Zzb3pHeHl6UElnU3d0eGhhcUlNYS1IY21ZYXUzbElEWWg4QzV5NXoxZzY0YzhvMGI4a0lneG9MeFFDODNJSi04dkdsY0VqMlN3?oc=5",
-      "time": "2026-12-03T03:16:33+08:00"
-    },
-    {
-      "title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
-      "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
-      "time": "2026-12-03T05:24:18+08:00"
     }
   ],
-  "news_at": "2026-12-03T10:32:02.537641+08:00",
+  "news_at": "2026-12-03T10:47:32.753271+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
