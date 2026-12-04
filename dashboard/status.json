@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:19:31.387794+08:00",
+  "generated_at": "2026-12-04T22:20:31.646682+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 169734.0,
+      "_total_idr_from_log": 170143.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-04T22:19:31.387040+08:00"
+      "unrealized_at": "2026-12-04T22:20:31.646018+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.001407,
-          "value_usd": 0.171021,
-          "value_idr": 3151.74,
-          "unrealized_idr": -16828.28,
-          "unrealized_pct": -84.49
+          "price": 0.0014,
+          "value_usd": 0.17017,
+          "value_idr": 3136.06,
+          "unrealized_idr": -16843.96,
+          "unrealized_pct": -84.57
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,21 +142,21 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 51707.19,
-          "value_usd": 0.879022,
-          "value_idr": 16199.49,
-          "unrealized_idr": -3780.53,
-          "unrealized_pct": -17.04
+          "price": 51950.0,
+          "value_usd": 0.88315,
+          "value_idr": 16275.53,
+          "unrealized_idr": -3704.49,
+          "unrealized_pct": -16.65
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-04T21:18:39+07:00",
-      "unrealized_idr": -20608.81,
-      "unrealized_at": "2026-12-04T22:19:31.387040+08:00",
-      "usd_idr_used": 18428.983670244186
+      "updated": "2026-12-04T21:19:40+07:00",
+      "unrealized_idr": -20548.45,
+      "unrealized_at": "2026-12-04T22:20:31.646018+08:00",
+      "usd_idr_used": 18428.958232663073
     },
     "pumpfun": {
       "baseline_sol": 0.02690429,
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-04T21:19:01+07:00"
+      "updated": "2026-12-04T21:20:05+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-04T21:19:06+07:00",
+      "updated": "2026-12-04T21:20:11+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,12 +217,12 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-04T21:19:26+07:00",
+      "updated": "2026-12-04T21:20:30+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
-      "updated": "2026-12-04T22:15:02.822127+08:00",
-      "fetched_at": "2026-12-04T22:15:02.822127+08:00",
+      "updated": "2026-12-04T22:20:02.319571+08:00",
+      "fetched_at": "2026-12-04T22:20:02.319571+08:00",
       "source": "Pluang MCP (portfolio_get_holdings + portfolio_get_wallet_balance)",
       "cash_idr": 113157.0,
       "cash_usd": 3.28,
@@ -230,22 +230,22 @@
       "realized_idr": 0,
       "total_deposited_idr": 500000,
       "trades_count": 6,
-      "usd_idr": 18428.983670244186,
+      "usd_idr": 18428.958232663073,
       "positions": [
         {
           "symbol": "SEZL",
           "name": "Sezzle Inc",
           "qty": 0.0179,
           "entry": 151.826,
-          "price": 158.46,
-          "value_usd": 2.836434,
-          "pnl_usd": 0.1187486,
-          "pnl_pct": 4.37,
+          "price": 156.6,
+          "value_usd": 2.80314,
+          "pnl_usd": 0.0854546,
+          "pnl_pct": 3.14,
           "currency": "USD",
-          "entry_idr": 50084.18,
-          "value_idr": 52272.6,
-          "unrealized_idr": 2188.42,
-          "unrealized_pct": 4.37
+          "entry_idr": 50084.11,
+          "value_idr": 51658.95,
+          "unrealized_idr": 1574.84,
+          "unrealized_pct": 3.14
         },
         {
           "symbol": "PHG",
@@ -257,8 +257,8 @@
           "pnl_usd": 0.0139688,
           "pnl_pct": 0.51,
           "currency": "USD",
-          "entry_idr": 50077.06,
-          "value_idr": 50334.49,
+          "entry_idr": 50076.99,
+          "value_idr": 50334.42,
           "unrealized_idr": 257.43,
           "unrealized_pct": 0.51
         },
@@ -272,8 +272,8 @@
           "pnl_usd": -0.0260858,
           "pnl_pct": -0.95,
           "currency": "USD",
-          "entry_idr": 50475.75,
-          "value_idr": 49995.01,
+          "entry_idr": 50475.68,
+          "value_idr": 49994.94,
           "unrealized_idr": -480.73,
           "unrealized_pct": -0.95
         },
@@ -282,30 +282,30 @@
           "name": "Pfizer Inc",
           "qty": 0.094041687,
           "entry": 28.498,
-          "price": 28.64,
-          "value_usd": 2.69335391568,
-          "pnl_usd": 0.013353919554,
-          "pnl_pct": 0.5,
+          "price": 28.610000000000003,
+          "value_usd": 2.69053266507,
+          "pnl_usd": 0.010532668944,
+          "pnl_pct": 0.39,
           "currency": "USD",
-          "entry_idr": 49389.68,
-          "value_idr": 49635.78,
-          "unrealized_idr": 246.1,
-          "unrealized_pct": 0.5
+          "entry_idr": 49389.61,
+          "value_idr": 49583.71,
+          "unrealized_idr": 194.11,
+          "unrealized_pct": 0.39
         },
         {
           "symbol": "KO",
           "name": "The Coca-Cola Co K",
           "qty": 0.02765,
           "entry": 99.11,
-          "price": 95.52,
-          "value_usd": 2.641128,
-          "pnl_usd": -0.0992635,
-          "pnl_pct": -3.62,
+          "price": 95.2,
+          "value_usd": 2.63228,
+          "pnl_usd": -0.1081115,
+          "pnl_pct": -3.95,
           "currency": "USD",
-          "entry_idr": 50502.63,
-          "value_idr": 48673.3,
-          "unrealized_idr": -1829.33,
-          "unrealized_pct": -3.62
+          "entry_idr": 50502.56,
+          "value_idr": 48510.18,
+          "unrealized_idr": -1992.38,
+          "unrealized_pct": -3.95
         },
         {
           "symbol": "AZN",
@@ -317,14 +317,14 @@
           "pnl_usd": 0.03283389324,
           "pnl_pct": 3.1,
           "currency": "USD",
-          "entry_idr": 19534.72,
-          "value_idr": 20139.82,
-          "unrealized_idr": 605.1,
+          "entry_idr": 19534.7,
+          "value_idr": 20139.79,
+          "unrealized_idr": 605.09,
           "unrealized_pct": 3.1
         }
       ],
-      "positions_value_idr": 271051.0,
-      "total_idr": 384208.0,
+      "positions_value_idr": 270221.99,
+      "total_idr": 383378.99,
       "wallets": {
         "IDR_CRYPTO_FUNDING": 113157,
         "IDR_CASH": 0,
@@ -333,12 +333,12 @@
         "USD_MARGIN": 0
       },
       "reported": {
-        "netAssetValueIdr": 271051.0,
-        "unrealisedPnLIdr": 3425.0
+        "netAssetValueIdr": 270222.0,
+        "unrealisedPnLIdr": 2597.0
       },
       "note": "AZN HOLD (TP +12% / SL -5%). Cash = IDR Crypto Funding (spendable IDR); USD cash separate.",
-      "unrealized_idr": 3425.0,
-      "unrealized_at": "2026-12-04T22:15:02.822127+08:00"
+      "unrealized_idr": 2597.0,
+      "unrealized_at": "2026-12-04T22:20:02.319571+08:00"
     }
   },
   "news": [
