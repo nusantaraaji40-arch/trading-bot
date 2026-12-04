@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:58:01.460273+08:00",
+  "generated_at": "2026-12-04T15:58:32.538026+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -109,7 +109,7 @@
       "_total_idr_from_log": 170436.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-04T15:57:31.407941+08:00"
+      "unrealized_at": "2026-12-04T15:58:31.530695+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.001442,
-          "value_usd": 0.175275,
-          "value_idr": 3230.14,
-          "unrealized_idr": -16749.88,
-          "unrealized_pct": -84.1
+          "price": 0.001433,
+          "value_usd": 0.174181,
+          "value_idr": 3209.98,
+          "unrealized_idr": -16770.04,
+          "unrealized_pct": -84.2
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,20 +142,20 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 50485.45,
-          "value_usd": 0.858253,
-          "value_idr": 15816.73,
-          "unrealized_idr": -4163.29,
-          "unrealized_pct": -19.0
+          "price": 50519.81,
+          "value_usd": 0.858837,
+          "value_idr": 15827.5,
+          "unrealized_idr": -4152.52,
+          "unrealized_pct": -18.94
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-04T14:57:08+07:00",
-      "unrealized_idr": -20913.17,
-      "unrealized_at": "2026-12-04T15:57:31.407941+08:00",
+      "updated": "2026-12-04T14:58:09+07:00",
+      "unrealized_idr": -20922.56,
+      "unrealized_at": "2026-12-04T15:58:31.530695+08:00",
       "usd_idr_used": 18428.996235793973
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-04T14:57:52+07:00"
+      "updated": "2026-12-04T14:58:23+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-04T14:57:37+07:00",
+      "updated": "2026-12-04T14:58:09+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,7 +217,7 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-04T14:57:38+07:00",
+      "updated": "2026-12-04T14:58:11+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
@@ -343,6 +343,12 @@
   },
   "news": [
     {
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-12-04T15:52:32+08:00"
+    },
+    {
       "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -365,12 +371,6 @@
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "time": "2026-12-04T08:37:19+08:00"
-    },
-    {
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-12-04T06:27:13+08:00"
     },
     {
       "title": "Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries AI Could Crack Crypto - WSJ",
@@ -406,7 +406,7 @@
       "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates - CNBC",
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5",
-      "time": "2026-12-04T15:25:36+08:00"
+      "time": "2026-12-04T15:48:51+08:00"
     },
     {
       "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus - Yahoo Finance",
@@ -415,25 +415,25 @@
       "time": "2026-12-04T06:43:48+08:00"
     },
     {
+      "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low - Yahoo! Finance Canada",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlNtRXV0TFgzZ2FXbjZkam5mbFdZa2JpOEtCRmg2NGQwMlhlXzlxeGV1bEtDTk0yQ1c3bzN3Y2N6V0dGXzJfNk4wamVRd2M1WmZJeVFDeTNLYnZ0XzZ4SXFCYmJTNG9ISGVFUjdWaXptZ3hoaHQ3czhSS2l3UmstNTJB?oc=5",
+      "time": "2026-12-04T15:24:00+08:00"
+    },
+    {
       "title": "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg.com",
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSjBrMm84TmYxU2txZy1LaWFaaFNWdklZSEY1U2JIM0tnbXdydUpheFJBQnpFQ0tfcnN4blBkVENNMkxubGFkZ1NIV1JOdS1DeHVmaG9WQ2VRR2QyMlRucVhEUHA5RWJlZlJQWnpwM2dtVV9Dd2d3SC1CV2c1eUc0SlRsSFF5N2g4Q2VqRUVkME1VY1R5MENpaFA3NHlOc05QbEQwR2hOWlBLUjJKYmVlcm8zQVI3ckhXQXptdDRqSmVad0xadUE?oc=5",
       "time": "2026-12-04T06:00:21+08:00"
     },
     {
-      "title": "investingLive Americas FX news wrap 3 Dec: Bitcoin breaks November low as U.S. stocks rebound - investingLive",
+      "title": "US stocks post strong weekly gains - BBC",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnhDcGtZUzlGc2tkbXJTaXRqSU4zZG5LalJQUHQxVjZPUzFrWkZodm9fbWU3MF96bGNLUVc5blZDeU1GY1Q1eTBjQWYtNEZwNUhub1RYNElmR3FFaHhtc2w1aTRnRmhDUlBZTV9pNXpJR2V0VXdkY2RxMDI4ZFA3a1dKSzR4NUt5VFdVaDU3aVh6ZXphdEVQSm1SQnpwdzVQYkVnMEdKWnlfaUwtS18teGFXTUgtTlpyVmlWYTdBRUk?oc=5",
-      "time": "2026-12-04T06:07:00+08:00"
-    },
-    {
-      "title": "Schwab sees volatile year ahead for U.S. stocks as AI growth cools (SH:NYSEARCA) - Seeking Alpha",
-      "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0dFRm4zcjAzd2o1c2VrUlJieWdsdlFGdzNrUEVkaUZlZGZNTHhpTV9iQ09WVjlvU1ktMlZOTGtYUjFqN2xsWXRaM2I0a1ROY042TTg4LWFjQXNEMEhXM1NVclhRYWNIaWdsQmZaZndvMEZFcEtVUThfT0hhX2NJR2k3cWhTTjRpcHEzSjhWR3ZuYUpTSU9jWXR2V0VySHMwajE2VA?oc=5",
-      "time": "2026-12-03T18:04:10+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByVlRuWFpKLVdZVGRYNGJBRE00TGNEaWprZEhsQTRrSnpYSGhtRzJ4cG5fYzVXTmZpZ2M0Q2FYVk9CMWRJd1BWekVkMzlScVNqVEgzclg2REg?oc=5",
+      "time": "2026-12-02T01:00:02+08:00"
     }
   ],
-  "news_at": "2026-12-04T15:43:02.249734+08:00",
+  "news_at": "2026-12-04T15:58:32.537910+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
