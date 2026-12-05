@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:34:01.253565+08:00",
+  "generated_at": "2026-12-05T18:35:01.552458+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 149504.0,
+      "_total_idr_from_log": 149631.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-05T18:33:32.210089+08:00"
+      "unrealized_at": "2026-12-05T18:35:01.551782+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.001001,
-          "value_usd": 0.121672,
-          "value_idr": 2242.28,
-          "unrealized_idr": -17737.74,
-          "unrealized_pct": -88.96
+          "price": 0.000996,
+          "value_usd": 0.121064,
+          "value_idr": 2231.08,
+          "unrealized_idr": -17748.94,
+          "unrealized_pct": -89.02
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,20 +142,20 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 42135.81,
-          "value_usd": 0.716309,
-          "value_idr": 13200.85,
-          "unrealized_idr": -6779.17,
-          "unrealized_pct": -32.39
+          "price": 42774.96,
+          "value_usd": 0.727174,
+          "value_idr": 13401.09,
+          "unrealized_idr": -6578.93,
+          "unrealized_pct": -31.37
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-05T17:33:57+07:00",
-      "unrealized_idr": -24516.91,
-      "unrealized_at": "2026-12-05T18:33:32.210089+08:00",
+      "updated": "2026-12-05T17:34:58+07:00",
+      "unrealized_idr": -24327.87,
+      "unrealized_at": "2026-12-05T18:35:01.551782+08:00",
       "usd_idr_used": 18428.998230248253
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-05T17:34:00+07:00"
+      "updated": "2026-12-05T17:34:30+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-05T17:33:56+07:00",
+      "updated": "2026-12-05T17:35:00+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,7 +217,7 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-05T17:34:00+07:00",
+      "updated": "2026-12-05T17:34:32+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
@@ -343,6 +343,12 @@
   },
   "news": [
     {
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-12-05T18:23:00+08:00"
+    },
+    {
       "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -365,12 +371,6 @@
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "time": "2026-12-05T05:48:33+08:00"
-    },
-    {
-      "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-12-05T05:18:52+08:00"
     },
     {
       "title": "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
@@ -427,13 +427,13 @@
       "time": "2026-12-04T01:04:53+08:00"
     },
     {
-      "title": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Nasdaq",
+      "title": "What 23-hour trading of US stocks means for European investors - Yahoo Finance",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2VoZTNJdjZiaVFwcms0b2pxOV9UY1piODRLUzdReUtVUGZRUXlibWpuRGNWRVY4eE5DaXIxS2VFZ2hOU0YyLXlFWC1yMjlQZ1RNTXVqb3ZIMkRBQTF6TWJHbzVYdm9FcVQ2ZDlXN0hSdGc3RU0yUVdTeTdQVzdDUS00amYwZmNCaWpFU0Q4Z0FtN3hM?oc=5",
-      "time": "2026-12-05T12:19:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDQ1VFI1b0VUZVdvYm1Kb0xQenJwYldJc2tkN25SMHY2Zmlob3VWV1d4dW9TTmlOWEx5TzBwLTB1NlMxSDM5UUZKSTc1TGFOUkNWQm1Va3VRUi1CUzZIelQzZFpLeERURXhXOUMwMDRkUzJMX1VBQUVudUJOM0JIdEtUNnQxR1dVZnBPWnNjcGx5XzBa?oc=5",
+      "time": "2026-12-01T15:01:00+08:00"
     }
   ],
-  "news_at": "2026-12-05T18:19:02.451273+08:00",
+  "news_at": "2026-12-05T18:34:32.152651+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
