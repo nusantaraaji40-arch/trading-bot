@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:30:31.761429+08:00",
+  "generated_at": "2026-12-08T01:31:32.713916+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 155255.0,
+      "_total_idr_from_log": 155186.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-08T01:30:02.044447+08:00"
+      "unrealized_at": "2026-12-08T01:31:31.751358+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.001145,
-          "value_usd": 0.139175,
-          "value_idr": 2559.42,
-          "unrealized_idr": -17420.6,
-          "unrealized_pct": -87.38
+          "price": 0.001147,
+          "value_usd": 0.139418,
+          "value_idr": 2563.89,
+          "unrealized_idr": -17416.13,
+          "unrealized_pct": -87.36
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,20 +142,20 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 47250.73,
-          "value_usd": 0.803262,
-          "value_idr": 14771.99,
-          "unrealized_idr": -5208.03,
-          "unrealized_pct": -24.19
+          "price": 47212.18,
+          "value_usd": 0.802607,
+          "value_idr": 14759.94,
+          "unrealized_idr": -5220.08,
+          "unrealized_pct": -24.25
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-08T00:30:09+07:00",
-      "unrealized_idr": -22628.63,
-      "unrealized_at": "2026-12-08T01:30:02.044447+08:00",
+      "updated": "2026-12-08T00:31:09+07:00",
+      "unrealized_idr": -22636.21,
+      "unrealized_at": "2026-12-08T01:31:31.751358+08:00",
       "usd_idr_used": 18389.993229681455
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-08T00:30:07+07:00"
+      "updated": "2026-12-08T00:31:09+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-08T00:30:23+07:00",
+      "updated": "2026-12-08T00:31:27+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,7 +217,7 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-08T00:30:09+07:00",
+      "updated": "2026-12-08T00:31:13+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
@@ -343,6 +343,12 @@
   },
   "news": [
     {
+      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-12-08T01:17:35+08:00"
+    },
+    {
       "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -365,12 +371,6 @@
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "time": "2026-12-07T21:29:45+08:00"
-    },
-    {
-      "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-12-07T21:08:46+08:00"
     },
     {
       "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist - Reuters",
@@ -403,22 +403,16 @@
       "time": "2026-12-04T18:20:00+08:00"
     },
     {
-      "title": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes - Yahoo Finance",
-      "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm1BR3NDRjBwOTNjTWRwU3l0UGxxY0FXVEtza1pWMklUb1E1bjhMVzFHWk9tVGN6ZUJvMUZyeUpVUkFPWDJ1RTMtMzIzNDg1SHQzVzZMX2pTSC1iMzNTVlFoMFR2WEhyYjBsV3UtdmdnZkdpdEI4YWZ1SnZBNXpINm1MQzhfNnN3bWxWLXU4a1V2ODNmbGpzOVNIa0xlYlVmamFYc1JPMnI0Ym5neGo2c2ZEMUdOZmluWlpUOHhZeEpYV3Y3MnZSTzh1bGlIUWdXZWttbDF3?oc=5",
-      "time": "2026-12-08T00:30:18+08:00"
-    },
-    {
       "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates - CNBC",
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
       "time": "2026-12-08T00:17:59+08:00"
     },
     {
-      "title": "US stocks begin 23-hour trading in new era for Wall Street - Yahoo Finance",
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market - CNBC",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVI2TGU1Nzk1dS1jejFWMDYyamNJYmt1eEZibUpwa3FvR1ZuajZJdlJSSHl0aGRaRDNJUkpEZjA0V2pOclNkQlhJVHFYVkdDV204OHhHcWpVanJSNWNZNDBLRWlyU24wenlGSDg1bGQxbnNLd25yd25pNXZHckFfYUtwWENEaTR1dmRsV0dQb2JlQQ?oc=5",
-      "time": "2026-12-07T10:30:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52TDdqamQ1ZEhSSW82NVdwVmZXZE9QdzBhY09rNUtqdWNMUnZzQkt1OVB5SXptSGVTcW9Zb2JETUZTTXJQNjlWOWpqTTlvaVVFdUtueXl5UjdDTTB3UUlOWWRzNkpQRUlTY2EwenMxLUJBcW5y0gF6QVVfeXFMTWtiLWVYcWY3ZHZlQ292WGZLX05abkZwbUlSY1ZLRE11TXNRSm9xZWlyLUhPcEpYSS1wc281aXU5X1otSHNBcXp0cER1UFF5YURWOXRZTmd2bHhXTTBiQU1MTm1WSjl6YVdGTV8yZHpQTVVrb3F4SzU2NFE?oc=5",
+      "time": "2026-12-06T22:05:22+08:00"
     },
     {
       "title": "Why Cetera CIO Gene Goldman Is ‘Very Bullish’ About U.S. Stocks for 2027 - Barron's",
@@ -427,13 +421,19 @@
       "time": "2026-12-08T00:46:00+08:00"
     },
     {
-      "title": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Motley Fool",
+      "title": "Nasdaq drops more than 1%; U.S. stocks struggle as Tesla-SpaceX merger talks end (SP500:) - Seeking Alpha",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWEZJUW1pLVVYTWpHSW1YYW9qdXl5QXdkRFpxbDZHamlGWmh4bmxWUDJST2VvVDRtcE1kRUVRcVJsdTZnaHh0a0dkaGZ5RGdlMnNuaHdkYlpwZ2o4T1gwdUxOMlg4eWhxZjNZcm1mZzBHWU5GbVB2RUNDY0NSWHYzTHpDWDNzOVVpSjRvS1M5VTFKUWNBejI2UERWWkxseHU5NmwyeExqNHd1MGFTY0gxTEM5am9tRmk1Vnc?oc=5",
-      "time": "2026-12-06T22:55:02+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTEQ3dVRpRzVORVQ2UlZZcElHQVZUZ1NPa3JwUUdrV3lPWnVBdFF3MkJVR0I0ZThvNGU5MUlWeTJYQkpsY1Zabnpra1JvUTM5MGhQUkY0R2RxWEhiMzdNVWllQ1I2Y2xNOGQyWVpOanpNdFExUHNDUXlGT1FGQloxbXZtN09hR2hjLUE?oc=5",
+      "time": "2026-12-08T00:18:15+08:00"
+    },
+    {
+      "title": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes - Yahoo Finance",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm1BR3NDRjBwOTNjTWRwU3l0UGxxY0FXVEtza1pWMklUb1E1bjhMVzFHWk9tVGN6ZUJvMUZyeUpVUkFPWDJ1RTMtMzIzNDg1SHQzVzZMX2pTSC1iMzNTVlFoMFR2WEhyYjBsV3UtdmdnZkdpdEI4YWZ1SnZBNXpINm1MQzhfNnN3bWxWLXU4a1V2ODNmbGpzOVNIa0xlYlVmamFYc1JPMnI0Ym5neGo2c2ZEMUdOZmluWlpUOHhZeEpYV3Y3MnZSTzh1bGlIUWdXZWttbDF3?oc=5",
+      "time": "2026-12-08T00:30:18+08:00"
     }
   ],
-  "news_at": "2026-12-08T01:16:02.483759+08:00",
+  "news_at": "2026-12-08T01:31:32.713742+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
