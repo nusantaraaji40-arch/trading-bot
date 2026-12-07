@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:06:01.949320+08:00",
+  "generated_at": "2026-12-08T04:06:32.865671+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -109,7 +109,7 @@
       "_total_idr_from_log": 156572.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-08T04:05:02.068797+08:00"
+      "unrealized_at": "2026-12-08T04:06:31.903339+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.001126,
-          "value_usd": 0.136865,
-          "value_idr": 2516.95,
-          "unrealized_idr": -17463.07,
-          "unrealized_pct": -87.59
+          "price": 0.001128,
+          "value_usd": 0.137108,
+          "value_idr": 2521.42,
+          "unrealized_idr": -17458.6,
+          "unrealized_pct": -87.56
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,11 +142,11 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 47706.04,
-          "value_usd": 0.811003,
-          "value_idr": 14914.33,
-          "unrealized_idr": -5065.69,
-          "unrealized_pct": -23.46
+          "price": 47724.05,
+          "value_usd": 0.811309,
+          "value_idr": 14919.96,
+          "unrealized_idr": -5060.06,
+          "unrealized_pct": -23.43
         }
       ],
       "realized_idr": -6087.530147940009,
@@ -154,8 +154,8 @@
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
       "updated": "2026-12-08T03:05:39+07:00",
-      "unrealized_idr": -22528.76,
-      "unrealized_at": "2026-12-08T04:05:02.068797+08:00",
+      "unrealized_idr": -22518.66,
+      "unrealized_at": "2026-12-08T04:06:31.903339+08:00",
       "usd_idr_used": 18389.990102410247
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-08T03:05:56+07:00"
+      "updated": "2026-12-08T03:06:26+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-08T03:05:31+07:00",
+      "updated": "2026-12-08T03:06:03+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,7 +217,7 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-08T03:05:50+07:00",
+      "updated": "2026-12-08T03:06:22+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
@@ -343,6 +343,12 @@
   },
   "news": [
     {
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-12-08T03:56:18+08:00"
+    },
+    {
       "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -367,16 +373,10 @@
       "time": "2026-12-07T22:10:09+08:00"
     },
     {
-      "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-12-07T21:51:07+08:00"
-    },
-    {
       "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist - WSJ",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDc5S085WEx3ZkpGMDFuT2plLWNMZDFsVFVFb29GLThOdVdBc3RxQmYzQlhTUzNfa3RBdWl3SVo5THMyaXdTWVpCQmxSSnYySVlPOTJocU1JaVo1NmYwU0tfb1Vwc2xxRUhuS0JaUndNbU5MUW1TRk43NFgwZXdhVHNwbHhlTVVxX2EwckZ4YkR5bUV4dzhWSzM1WkFwWVdka0hoWXRTX3dyMkpJ?oc=5",
-      "time": "2026-12-07T22:05:00+08:00"
+      "time": "2026-12-07T22:44:44+08:00"
     },
     {
       "title": "Bitcoin hasn't been hacked, so why is it crashing? - ABC News & Headlines – Australian Broadcasting Corporation",
@@ -385,28 +385,22 @@
       "time": "2026-12-05T16:11:22+08:00"
     },
     {
-      "title": "Cryptocurrency Regulation: A Guide to U.S. & Global Policies - Britannica",
-      "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaYUYwenI5SXdsdkhCX1Y2Nm9VZC11TEFnUVV4YV9abktxeUlYQ2NDeXhDNUh4YmFWQ1dmV21KaTFYSEVYRGt1b0taTFdZYm5TNlVFb2w2bWxHeUhjMzZpd2pCQjBGY2NNa2c?oc=5",
-      "time": "2026-12-03T16:00:00+08:00"
-    },
-    {
       "title": "The Anti-Corruption Agenda Must Address Cryptocurrency’s Role - Lawfare",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSFJCTzNFMkZJcWRMcFVSeTM1Ym1BMGxqdGcydGtNQXhQT1l4MTVYYUZjZC1pSWIxVk9TQnpZZWRVRmp3SVNpYkQ2MW4tTC16VW5oejBiVU5WRWFCcWg3VHdYZ1R4cmctaWNZZmZBNDBwQ0h4R1laYUxtaS1JRzZiNURrVTEySzJTaVA0NWcwT1ZOODhkWElOYU01dW01TEU?oc=5",
       "time": "2026-12-04T04:03:13+08:00"
     },
     {
-      "title": "Onondaga County victim lost money to $674,000 cryptocurrency scam - WSYR",
+      "title": "1 Top Cryptocurrency to Buy Before January 2027 - Nasdaq",
       "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXpPYU1aVFZSTS1QVnlxMUR0VURHQWw4bWhUN2tGMTFVVzFONkJfd0ViSHpPOHNYWHdkUFB5OEI3NTR2cGZYdkFwNmx5NDlVZDkzejJCVkpPM053VVFRbGRRQ2xBU0ZjWlJiWlp3eHJfSkxGZlY3UnREOU9fZHY5RzhyN0NXY0tQLUY4bVBvczY5TEsxU2o2T002V3BvTFZB0gGmAUFVX3lxTFA2MVBmWUdseDZCRjQ4WEdESE12SExzSzVjTFZWMDBQLVRXOGljMUx1LWxaMFpSUVFsZUV1MkZEQ2FnWV9STlBqd0tJMm9UQzV0LWlMdzhfbDYxVDJMT0ZRRWpwUHg2MFZpZGh2X3dKWUpyNUtBX0lKSml4OGd5Qmozb21NZTgzSURWYkVDdU96Ul9ZMkNkT2xXQnB1RkpXZTVpdnVhV0E?oc=5",
-      "time": "2026-11-26T16:00:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvXzJOUzRnaHZ5b21NOXk2Ykt5aldvRE1IMnBaVkJtOS1RMWZPcTlZSVotUm1CM1I5OFVsRGxWX21OaHJFcGcwQ0NzOEJ4aTlZOTFvRzU0Z2FwbGZKSGFPUElJUkRoVFJSdUdDUlZDbXNGSGZ4VlRMaA?oc=5",
+      "time": "2026-12-04T18:20:00+08:00"
     },
     {
-      "title": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes - Yahoo Finance",
-      "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm1BR3NDRjBwOTNjTWRwU3l0UGxxY0FXVEtza1pWMklUb1E1bjhMVzFHWk9tVGN6ZUJvMUZyeUpVUkFPWDJ1RTMtMzIzNDg1SHQzVzZMX2pTSC1iMzNTVlFoMFR2WEhyYjBsV3UtdmdnZkdpdEI4YWZ1SnZBNXpINm1MQzhfNnN3bWxWLXU4a1V2ODNmbGpzOVNIa0xlYlVmamFYc1JPMnI0Ym5neGo2c2ZEMUdOZmluWlpUOHhZeEpYV3Y3MnZSTzh1bGlIUWdXZWttbDF3?oc=5",
-      "time": "2026-12-08T00:30:18+08:00"
+      "title": "Bronx man charged in $6 million cryptocurrency phishing scheme - SC Media",
+      "source": "Google News · Kripto",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVi1ZTXJMekF0MDVuaHI2YUphUGYteXZYemhRZFp1YWZrZWpmajZKSTBQUTVRX0J6NTVtTmRnRHpseHljbm9LbjRDa2pLc09UcHN3LURWc3BScFRSS0VmRW5UNW1sbHIyNkdQRjBVYVN5ZEdjdzRrcDlOcGFTS0ZuQlIycXFqZ0ozNHlxSzNYN3Y4ZWhLT3c?oc=5",
+      "time": "2026-12-07T10:25:13+08:00"
     },
     {
       "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates - CNBC",
@@ -415,10 +409,16 @@
       "time": "2026-12-08T00:17:59+08:00"
     },
     {
-      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market - CNBC",
+      "title": "Wall Street's 23-hour trading era ramps up pressure on rivals - Reuters",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52TDdqamQ1ZEhSSW82NVdwVmZXZE9QdzBhY09rNUtqdWNMUnZzQkt1OVB5SXptSGVTcW9Zb2JETUZTTXJQNjlWOWpqTTlvaVVFdUtueXl5UjdDTTB3UUlOWWRzNkpQRUlTY2EwenMxLUJBcW5y0gF6QVVfeXFMTWtiLWVYcWY3ZHZlQ292WGZLX05abkZwbUlSY1ZLRE11TXNRSm9xZWlyLUhPcEpYSS1wc281aXU5X1otSHNBcXp0cER1UFF5YURWOXRZTmd2bHhXTTBiQU1MTm1WSjl6YVdGTV8yZHpQTVVrb3F4SzU2NFE?oc=5",
-      "time": "2026-12-06T22:05:22+08:00"
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
+      "time": "2026-12-07T20:25:34+08:00"
+    },
+    {
+      "title": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes - Yahoo Finance",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm1BR3NDRjBwOTNjTWRwU3l0UGxxY0FXVEtza1pWMklUb1E1bjhMVzFHWk9tVGN6ZUJvMUZyeUpVUkFPWDJ1RTMtMzIzNDg1SHQzVzZMX2pTSC1iMzNTVlFoMFR2WEhyYjBsV3UtdmdnZkdpdEI4YWZ1SnZBNXpINm1MQzhfNnN3bWxWLXU4a1V2ODNmbGpzOVNIa0xlYlVmamFYc1JPMnI0Ym5neGo2c2ZEMUdOZmluWlpUOHhZeEpYV3Y3MnZSTzh1bGlIUWdXZWttbDF3?oc=5",
+      "time": "2026-12-08T03:45:34+08:00"
     },
     {
       "title": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Motley Fool",
@@ -427,13 +427,13 @@
       "time": "2026-12-06T22:55:02+08:00"
     },
     {
-      "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End - WSJ",
+      "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmZpWjFUdmN1RWdVeHhkdFpJVFVhZVdUQVZIaXNPUjRDNEhkZGM1MUJuVWtqYnlrcHpndzNsbTROWGhxclpIblVPcGdNczNVNXRXOHZCRExoYnh5SHlHSGFNeG1USlA3aktxT0Zydzc2R1h5VlpOUlJQU1MyYzV0RzVINkRienVYLXM2b09WUEZzQXlPSzh2VzZFQ1h0dnByREZJVFY1Zktxdw?oc=5",
-      "time": "2026-12-08T03:35:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
+      "time": "2026-12-05T05:52:00+08:00"
     }
   ],
-  "news_at": "2026-12-08T03:51:02.122990+08:00",
+  "news_at": "2026-12-08T04:06:32.865475+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
