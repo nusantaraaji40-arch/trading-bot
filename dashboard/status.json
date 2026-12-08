@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:17:02.038671+08:00",
+  "generated_at": "2026-12-08T18:18:03.382158+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 158073.0,
+      "_total_idr_from_log": 158172.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-08T18:17:02.038025+08:00"
+      "unrealized_at": "2026-12-08T18:18:02.163549+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.001128,
-          "value_usd": 0.137108,
-          "value_idr": 2521.83,
-          "unrealized_idr": -17458.19,
-          "unrealized_pct": -87.56
+          "price": 0.001134,
+          "value_usd": 0.137838,
+          "value_idr": 2535.24,
+          "unrealized_idr": -17444.78,
+          "unrealized_pct": -87.5
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,20 +142,20 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 47601.59,
-          "value_usd": 0.809227,
-          "value_idr": 14884.07,
-          "unrealized_idr": -5095.95,
-          "unrealized_pct": -23.62
+          "price": 47578.28,
+          "value_usd": 0.808831,
+          "value_idr": 14876.78,
+          "unrealized_idr": -5103.24,
+          "unrealized_pct": -23.66
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-08T17:16:05+07:00",
-      "unrealized_idr": -22554.14,
-      "unrealized_at": "2026-12-08T18:17:02.038025+08:00",
+      "updated": "2026-12-08T17:17:05+07:00",
+      "unrealized_idr": -22548.02,
+      "unrealized_at": "2026-12-08T18:18:02.163549+08:00",
       "usd_idr_used": 18392.95088440213
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-08T17:16:39+07:00"
+      "updated": "2026-12-08T17:17:40+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-08T17:16:31+07:00",
+      "updated": "2026-12-08T17:17:35+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,7 +217,7 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-08T17:16:41+07:00",
+      "updated": "2026-12-08T17:17:45+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
@@ -343,6 +343,12 @@
   },
   "news": [
     {
+      "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-12-08T18:03:06+08:00"
+    },
+    {
       "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -367,22 +373,10 @@
       "time": "2026-12-08T13:57:10+08:00"
     },
     {
-      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-12-08T12:57:35+08:00"
-    },
-    {
       "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist - Reuters",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
       "time": "2026-12-07T20:45:02+08:00"
-    },
-    {
-      "title": "Commission proposes transaction ban on KuCoin in 22nd package of Russia sanctions, document shows - Reuters",
-      "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
-      "time": "2026-12-08T17:21:48+08:00"
     },
     {
       "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch - CNBC",
@@ -401,6 +395,12 @@
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQjdSYWNtZ2tJT3JQRmtQVG5wWjNnWlNNdlFCdnlGM2pPWjZOMWUxNW1pUkFqMThwZElkQ2JINjQzWkFsTmk4UmlsNEpiLWRaRFNmZTA1SW8yc2gxYWJLSkF6U2ZveTYxbzVZMjIxRmREaGlWaC01azNFdHRpQ045UXh4V2ZyZG9vWFVMRTcwRjhsSlNSeWxTMQ?oc=5",
       "time": "2026-12-07T21:48:01+08:00"
+    },
+    {
+      "title": "Bitcoin Could Eventually Go To Zero (Cryptocurrency:BTC-USD) - Seeking Alpha",
+      "source": "Google News · Kripto",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXIzd0tlSjFNeld0WjNBZEQ3UDVvaW42blo5WU01VjFpYm1kNFNDMEhOWk4ydHhnR0ZkMDZPWUZIRm1HOGFzMXdsMDlUTDM0SVFxRHNvUFFfNGU5eUlHRm5mTU1wMFRCNDJZMnZoZUh5b2tOV0VtN0Nsd1M3MFVhaG5n?oc=5",
+      "time": "2026-12-08T00:28:31+08:00"
     },
     {
       "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates - CNBC",
@@ -433,7 +433,7 @@
       "time": "2026-12-08T07:07:00+08:00"
     }
   ],
-  "news_at": "2026-12-08T18:02:32.373883+08:00",
+  "news_at": "2026-12-08T18:18:03.382047+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
