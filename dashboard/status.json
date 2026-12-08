@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:51:01.632982+08:00",
+  "generated_at": "2026-12-09T03:51:32.887454+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -109,7 +109,7 @@
       "_total_idr_from_log": 157245.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-09T03:50:01.866929+08:00"
+      "unrealized_at": "2026-12-09T03:51:31.660185+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.001056,
-          "value_usd": 0.128357,
-          "value_idr": 2360.87,
-          "unrealized_idr": -17619.15,
-          "unrealized_pct": -88.36
+          "price": 0.001061,
+          "value_usd": 0.128965,
+          "value_idr": 2372.04,
+          "unrealized_idr": -17607.98,
+          "unrealized_pct": -88.3
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,20 +142,20 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 47683.16,
-          "value_usd": 0.810614,
-          "value_idr": 14909.62,
-          "unrealized_idr": -5070.4,
-          "unrealized_pct": -23.49
+          "price": 47652.37,
+          "value_usd": 0.81009,
+          "value_idr": 14899.99,
+          "unrealized_idr": -5080.03,
+          "unrealized_pct": -23.54
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-09T02:50:19+07:00",
-      "unrealized_idr": -22689.55,
-      "unrealized_at": "2026-12-09T03:50:01.866929+08:00",
+      "updated": "2026-12-09T02:51:19+07:00",
+      "unrealized_idr": -22688.01,
+      "unrealized_at": "2026-12-09T03:51:31.660185+08:00",
       "usd_idr_used": 18392.997121900746
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-09T02:50:32+07:00"
+      "updated": "2026-12-09T02:51:05+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-09T02:50:36+07:00",
+      "updated": "2026-12-09T02:51:08+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,7 +217,7 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-09T02:50:57+07:00",
+      "updated": "2026-12-09T02:51:28+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
@@ -343,6 +343,12 @@
   },
   "news": [
     {
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-12-09T03:36:24+08:00"
+    },
+    {
       "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -367,12 +373,6 @@
       "time": "2026-12-08T23:43:28+08:00"
     },
     {
-      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-12-08T23:29:27+08:00"
-    },
-    {
       "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist - WSJ",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDc5S085WEx3ZkpGMDFuT2plLWNMZDFsVFVFb29GLThOdVdBc3RxQmYzQlhTUzNfa3RBdWl3SVo5THMyaXdTWVpCQmxSSnYySVlPOTJocU1JaVo1NmYwU0tfb1Vwc2xxRUhuS0JaUndNbU5MUW1TRk43NFgwZXdhVHNwbHhlTVVxX2EwckZ4YkR5bUV4dzhWSzM1WkFwWVdka0hoWXRTX3dyMkpJ?oc=5",
@@ -391,22 +391,22 @@
       "time": "2026-12-07T21:35:32+08:00"
     },
     {
+      "title": "Bitcoin’s Price Has Been Dropping. Here’s How Many Americans Actually Own Crypto - Investopedia",
+      "source": "Google News · Kripto",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEl4cDlKSVNlYnA1SE1JYmYyaHhsVTFfcXRUVXNTcUJiYkVNcHdtZF9FZkJFWmpVMzM5RVktUDJMUjVTZG1EUTdGOHBBU0J0SHl1c3lDWnl4MG56X0lJZHQ2anZzNG54eVRvRlFtT3hlVDVlcUR0dVFDeW1zOGtoZE9jZmZPUWR6UXBSQkVYaVZsaHFkSVhVcnpmZEVGLUJJbjVlVUs5TnB3bV9RalBsSjFmcThNcV9MU1JtMmhR?oc=5",
+      "time": "2026-12-09T03:08:30+08:00"
+    },
+    {
       "title": "Bitcoin Plunged Below $41,000 Over the Weekend. Here’s What’s Driving the Cryptocurrency’s Collapse. - Yahoo Finance",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQjdSYWNtZ2tJT3JQRmtQVG5wWjNnWlNNdlFCdnlGM2pPWjZOMWUxNW1pUkFqMThwZElkQ2JINjQzWkFsTmk4UmlsNEpiLWRaRFNmZTA1SW8yc2gxYWJLSkF6U2ZveTYxbzVZMjIxRmREaGlWaC01azNFdHRpQ045UXh4V2ZyZG9vWFVMRTcwRjhsSlNSeWxTMQ?oc=5",
       "time": "2026-12-07T21:48:01+08:00"
     },
     {
-      "title": "Medina police remind residents: We don’t take Bitcoin or phone payments - Cleveland.com",
-      "source": "Google News · Kripto",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU01lZTFST1g5RjJQUHEtdWNzYTM4Y0lELXZQWGUyaWJxbUZqdEpVbWcySnN1YkFrTFIzVVdWbTZBVTROU0NmUkZDTTJkS2k3eDN2RGZEMFhJZm41ZGF5TlpGRDlRRmtwMDdCeEFSRlpRX1hyQUdfVlJUbkRyUTM4cHNITi1oSmlBVnpDM1lkZzF1V21hU3hQSGhkM1RwN2h0ZEx3ZW1RV041V3EwOGFidjFsVUxsVHpwd0p5OWdsekU2dw?oc=5",
-      "time": "2026-12-08T23:25:00+08:00"
-    },
-    {
       "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates - CNBC",
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tSlBLb3dVeTRTaVBVUWFDWmRfMUc4TzdFdjI1WGhISl9IVHJqZWpjcWVIR0VZZXRzOVo4QjBIOHBvWTVmRDRUaWh3bTlueGZSMDlrdDJ2SmJFanEyUk9kYW91M1dOMHJ5eVhHM0JRaWNfYjVRaVNn0gF8QVVfeXFMTjNNZ1JvcHdCaHZzOHMyUllYbHRDWTdEd3BXVjdIdFMtS3JOaHA0RHJnOVpCeU1XVlNRUHltU3F1UmY5aWhzSGNaeHZuWjdUUVZEOEdzRl9jMkNhZVVuWmFSWjhqdkNXSXgtX0NJVFVCQjk2M2ZLbnJlRk1JTw?oc=5",
-      "time": "2026-12-09T02:27:59+08:00"
+      "time": "2026-12-09T03:14:29+08:00"
     },
     {
       "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout - Bloomberg.com",
@@ -433,7 +433,7 @@
       "time": "2026-12-09T01:17:19+08:00"
     }
   ],
-  "news_at": "2026-12-09T03:36:02.807524+08:00",
+  "news_at": "2026-12-09T03:51:32.887295+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
