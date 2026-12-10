@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:31:31.230617+08:00",
+  "generated_at": "2026-12-11T00:32:02.025834+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -109,7 +109,7 @@
       "_total_idr_from_log": 155661.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-11T00:30:31.267399+08:00"
+      "unrealized_at": "2026-12-11T00:32:01.526595+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.001015,
-          "value_usd": 0.123373,
-          "value_idr": 2268.95,
-          "unrealized_idr": -17711.07,
-          "unrealized_pct": -88.81
+          "price": 0.000995,
+          "value_usd": 0.120942,
+          "value_idr": 2224.24,
+          "unrealized_idr": -17755.78,
+          "unrealized_pct": -89.03
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,11 +142,11 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 47611.02,
-          "value_usd": 0.809387,
-          "value_idr": 14885.39,
-          "unrealized_idr": -5094.63,
-          "unrealized_pct": -23.61
+          "price": 47571.78,
+          "value_usd": 0.80872,
+          "value_idr": 14873.12,
+          "unrealized_idr": -5106.9,
+          "unrealized_pct": -23.67
         }
       ],
       "realized_idr": -6087.530147940009,
@@ -154,8 +154,8 @@
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
       "updated": "2026-12-10T23:31:16+07:00",
-      "unrealized_idr": -22805.7,
-      "unrealized_at": "2026-12-11T00:30:31.267399+08:00",
+      "unrealized_idr": -22862.68,
+      "unrealized_at": "2026-12-11T00:32:01.526595+08:00",
       "usd_idr_used": 18390.93469298927
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-10T23:30:58+07:00"
+      "updated": "2026-12-10T23:31:32+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-10T23:31:25+07:00",
+      "updated": "2026-12-10T23:31:57+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -343,6 +343,12 @@
   },
   "news": [
     {
+      "title": "Aptos Labs names new CTO to lead post-quantum push",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-12-11T00:30:00+08:00"
+    },
+    {
       "title": "Here’s what happened in crypto today",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -365,12 +371,6 @@
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "time": "2026-12-10T20:06:40+08:00"
-    },
-    {
-      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-12-10T19:34:16+08:00"
     },
     {
       "title": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
@@ -401,9 +401,39 @@
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOVlFdkI4Z2JsTDJRbnB2dVVla3JkUEdmZ2dRMlJWc1lLai1NMDZYSVJtbURUMGZYVlc2VU55ajE3Wk9nemRQSktrYWxfQlNqOHExTTlvaXBiZkxUWV90Wk5FSkFCX2wxNDRoTWxsY3hkWF8wZTNRS2NEUGxvNHNsWFRZd1R5dFNvdnRlTmJ0amhaU1RQbGJmNHQ4S1doWm92RGNMakRHbm9aV0MxaktuZ29hdk1vaXR1MVBURkgwd1JzUUt2dnBNYnFkeGc?oc=5",
       "time": "2026-12-09T00:01:00+08:00"
+    },
+    {
+      "title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases - WSJ",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzNQRm5hNkhHbEtIZ21wUlNsa0dfWUhaSk5rQms0LXZTQkVsT1pWdm1xRlB0NWlVZzU5TVdlakR0bjJUbjlzT2NUVGRqUXdSWXFELUFBa3p4LXMxMkRnMDlmOENPQWFGVDBMdnl0THEydlF0cmF3blEyQXJLYWpnNDhicmgxal9JMEVtLUpnMk94TkhLUGRuN3NKN2VnTUk1bEJlOWFDeTEycjJGSm1VcFJjZnFXZjA4Z3c?oc=5",
+      "time": "2026-12-10T05:52:00+08:00"
+    },
+    {
+      "title": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
+      "time": "2026-12-10T06:43:22+08:00"
+    },
+    {
+      "title": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjFDUVNnUktSUXpINmwzZUdGb0pCSjJJN0VBanAyUFpjUUcxT2hyUEdSN1dxSW9WSW1hZG1YQUp4T3NrLVY2UXQzS2ZlX2Q4bWROejNSbm1zVzMwWTZPZ05vbEdUWkk0NDFPWGo5UWF1bjVUeENrQXgxVk11Ym5iUnlhT3RYbXR6a2I3M3lCQU9DMmhqdHpUeW94d2g0cVpEbUo2VWx3?oc=5",
+      "time": "2026-12-10T17:54:55+08:00"
+    },
+    {
+      "title": "US stocks fall following the latest reminder that inflation remains too high for most people - Mainline Media News",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54elZMZUtmVV84TUVCYkh1c0c3MTBZU2lVQjVpZjR6UVFGb3BUWjJiamg4MndVQ05IOGZNVUVWVVc5WXJhY0UzRGlOMDZSdzJmV0VyZmFzYnhkYkNoV2hwU3hhSVp6c0FBUXBWNVl0NkJIamo3NWcwNWFB?oc=5",
+      "time": "2026-12-10T22:40:16+08:00"
+    },
+    {
+      "title": "U.S. stocks end flat after choppy trading as Fed projects two rate hikes next year - Yahoo Finance",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5",
+      "time": "2026-12-09T09:08:00+08:00"
     }
   ],
-  "news_at": "2026-12-11T00:16:32.178783+08:00",
+  "news_at": "2026-12-11T00:32:02.025711+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
