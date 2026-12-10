@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:54:01.504303+08:00",
+  "generated_at": "2026-12-10T12:55:31.273481+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 158566.0,
+      "_total_idr_from_log": 158555.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-10T12:54:01.503225+08:00"
+      "unrealized_at": "2026-12-10T12:55:31.272792+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -129,8 +129,8 @@
           "symbol": "FLOATUSDT",
           "price": 0.001146,
           "value_usd": 0.139296,
-          "value_idr": 2561.93,
-          "unrealized_idr": -17418.09,
+          "value_idr": 2562.07,
+          "unrealized_idr": -17417.95,
           "unrealized_pct": -87.37
         },
         {
@@ -142,10 +142,10 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 48949.78,
-          "value_usd": 0.832146,
-          "value_idr": 15304.8,
-          "unrealized_idr": -4675.22,
+          "price": 48949.9,
+          "value_usd": 0.832148,
+          "value_idr": 15305.65,
+          "unrealized_idr": -4674.37,
           "unrealized_pct": -21.46
         }
       ],
@@ -153,10 +153,10 @@
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-10T11:53:31+07:00",
-      "unrealized_idr": -22093.31,
-      "unrealized_at": "2026-12-10T12:54:01.503225+08:00",
-      "usd_idr_used": 18391.964765944045
+      "updated": "2026-12-10T11:54:32+07:00",
+      "unrealized_idr": -22092.32,
+      "unrealized_at": "2026-12-10T12:55:31.272792+08:00",
+      "usd_idr_used": 18392.93456514528
     },
     "pumpfun": {
       "baseline_sol": 0.02690429,
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-10T11:53:50+07:00"
+      "updated": "2026-12-10T11:55:30+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-10T11:53:54+07:00",
+      "updated": "2026-12-10T11:55:30+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,12 +217,12 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-10T11:53:39+07:00",
+      "updated": "2026-12-10T11:55:14+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
-      "updated": "2026-12-10T12:50:02.864738+08:00",
-      "fetched_at": "2026-12-10T12:50:02.864738+08:00",
+      "updated": "2026-12-10T12:55:01.973042+08:00",
+      "fetched_at": "2026-12-10T12:55:01.973042+08:00",
       "source": "Pluang MCP (portfolio_get_holdings + portfolio_get_wallet_balance)",
       "cash_idr": 113157.0,
       "cash_usd": 3.28,
@@ -230,7 +230,7 @@
       "realized_idr": 0,
       "total_deposited_idr": 500000,
       "trades_count": 6,
-      "usd_idr": 18391.964765944045,
+      "usd_idr": 18392.93456514528,
       "positions": [
         {
           "symbol": "PHG",
@@ -242,9 +242,9 @@
           "pnl_usd": -0.0172772,
           "pnl_pct": -0.64,
           "currency": "USD",
-          "entry_idr": 49976.47,
-          "value_idr": 49658.71,
-          "unrealized_idr": -317.76,
+          "entry_idr": 49979.11,
+          "value_idr": 49661.33,
+          "unrealized_idr": -317.78,
           "unrealized_pct": -0.64
         },
         {
@@ -257,9 +257,9 @@
           "pnl_usd": -0.0425958,
           "pnl_pct": -1.56,
           "currency": "USD",
-          "entry_idr": 50374.36,
-          "value_idr": 49590.94,
-          "unrealized_idr": -783.42,
+          "entry_idr": 50377.01,
+          "value_idr": 49593.55,
+          "unrealized_idr": -783.46,
           "unrealized_pct": -1.56
         },
         {
@@ -272,9 +272,9 @@
           "pnl_usd": -0.011096919066,
           "pnl_pct": -0.41,
           "currency": "USD",
-          "entry_idr": 49290.47,
-          "value_idr": 49086.37,
-          "unrealized_idr": -204.09,
+          "entry_idr": 49293.06,
+          "value_idr": 49088.96,
+          "unrealized_idr": -204.1,
           "unrealized_pct": -0.41
         },
         {
@@ -287,9 +287,9 @@
           "pnl_usd": -0.080185,
           "pnl_pct": -2.93,
           "currency": "USD",
-          "entry_idr": 50401.18,
-          "value_idr": 48926.42,
-          "unrealized_idr": -1474.76,
+          "entry_idr": 50403.84,
+          "value_idr": 48929.0,
+          "unrealized_idr": -1474.84,
           "unrealized_pct": -2.93
         },
         {
@@ -302,9 +302,9 @@
           "pnl_usd": -0.0910394,
           "pnl_pct": -3.35,
           "currency": "USD",
-          "entry_idr": 49983.57,
-          "value_idr": 48309.18,
-          "unrealized_idr": -1674.39,
+          "entry_idr": 49986.21,
+          "value_idr": 48311.73,
+          "unrealized_idr": -1674.48,
           "unrealized_pct": -3.35
         },
         {
@@ -317,14 +317,14 @@
           "pnl_usd": 0.0238635126,
           "pnl_pct": 2.25,
           "currency": "USD",
-          "entry_idr": 19495.48,
-          "value_idr": 19934.38,
-          "unrealized_idr": 438.9,
+          "entry_idr": 19496.51,
+          "value_idr": 19935.43,
+          "unrealized_idr": 438.92,
           "unrealized_pct": 2.25
         }
       ],
-      "positions_value_idr": 265506.0,
-      "total_idr": 378663.0,
+      "positions_value_idr": 265520.0,
+      "total_idr": 378677.0,
       "wallets": {
         "IDR_CRYPTO_FUNDING": 113157,
         "IDR_CASH": 0,
@@ -333,12 +333,12 @@
         "USD_MARGIN": 0
       },
       "reported": {
-        "netAssetValueIdr": 265506.0,
-        "unrealisedPnLIdr": -2118.0
+        "netAssetValueIdr": 265520.0,
+        "unrealisedPnLIdr": -2104.0
       },
       "note": "AZN HOLD (TP +12% / SL -5%). Cash = IDR Crypto Funding (spendable IDR); USD cash separate.",
-      "unrealized_idr": -2118.0,
-      "unrealized_at": "2026-12-10T12:50:02.864738+08:00"
+      "unrealized_idr": -2104.0,
+      "unrealized_at": "2026-12-10T12:55:01.973042+08:00"
     }
   },
   "news": [
@@ -401,9 +401,39 @@
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
       "time": "2026-12-08T17:21:00+08:00"
+    },
+    {
+      "title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases - WSJ",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzNQRm5hNkhHbEtIZ21wUlNsa0dfWUhaSk5rQms0LXZTQkVsT1pWdm1xRlB0NWlVZzU5TVdlakR0bjJUbjlzT2NUVGRqUXdSWXFELUFBa3p4LXMxMkRnMDlmOENPQWFGVDBMdnl0THEydlF0cmF3blEyQXJLYWpnNDhicmgxal9JMEVtLUpnMk94TkhLUGRuN3NKN2VnTUk1bEJlOWFDeTEycjJGSm1VcFJjZnFXZjA4Z3c?oc=5",
+      "time": "2026-12-10T05:52:00+08:00"
+    },
+    {
+      "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout - Bloomberg.com",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5",
+      "time": "2026-12-09T05:12:17+08:00"
+    },
+    {
+      "title": "US House passes ban on government officials buying stocks - Reuters",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5",
+      "time": "2026-12-10T08:20:26+08:00"
+    },
+    {
+      "title": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates - Yahoo Finance",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDk4OHN0R0dTZUpOSTgtRUpBcUdzT3Bjell4dmxHajUtcnF4eXI1bkVFVmxWOUl6VVd3djJfQkkzQnA0SlRkMi1aaWxINTFqcWkzNXIzZ1VRNFFqYkhWa0ExbnFtUTFzSHhWZDVWUnUyV1RUVVJMUmxDWXdjNWtyMFdfaEp2TnRGblBlZTVaZU9QZ1hjd2tV?oc=5",
+      "time": "2026-12-10T08:40:00+08:00"
+    },
+    {
+      "title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike - AFP.com",
+      "source": "Google News · Saham AS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IRkZDYlVRb1hqczNGV0lndzhpWGRoaVhWRTNmX2ZHSXY0R1A5YWU3d2h5UWJCQVIzbFRpRENPR0g2c0kxSjhZQ29QZnkzM21XM1NSVUxIUEdTOFJTZi1zM0F6T0IydkNMQWJoaHhGVmZEQQ?oc=5",
+      "time": "2026-12-09T20:06:24+08:00"
     }
   ],
-  "news_at": "2026-12-10T12:39:02.360870+08:00",
+  "news_at": "2026-12-10T12:54:32.015074+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
