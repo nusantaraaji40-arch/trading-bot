@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:32:31.267005+08:00",
+  "generated_at": "2026-12-10T17:33:32.401003+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 156379.0,
+      "_total_idr_from_log": 156380.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-10T17:32:01.453916+08:00"
+      "unrealized_at": "2026-12-10T17:33:31.272211+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -142,20 +142,20 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 47666.5,
-          "value_usd": 0.81033,
-          "value_idr": 14906.83,
-          "unrealized_idr": -5073.19,
-          "unrealized_pct": -23.52
+          "price": 47701.71,
+          "value_usd": 0.810929,
+          "value_idr": 14917.84,
+          "unrealized_idr": -5062.18,
+          "unrealized_pct": -23.46
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-10T16:32:00+07:00",
-      "unrealized_idr": -22718.79,
-      "unrealized_at": "2026-12-10T17:32:01.453916+08:00",
+      "updated": "2026-12-10T16:33:01+07:00",
+      "unrealized_idr": -22707.78,
+      "unrealized_at": "2026-12-10T17:33:31.272211+08:00",
       "usd_idr_used": 18395.98503224454
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-10T16:32:10+07:00"
+      "updated": "2026-12-10T16:33:19+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-10T16:32:15+07:00",
+      "updated": "2026-12-10T16:33:19+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,7 +217,7 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-10T16:32:20+07:00",
+      "updated": "2026-12-10T16:33:23+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
@@ -379,7 +379,7 @@
       "time": "2026-12-08T17:21:00+08:00"
     },
     {
-      "title": "Bitcoin’s Struggles Raise a Key Question for Investors - Bloomberg",
+      "title": "Bitcoin’s Struggles Raise a Key Question for Investors - Bloomberg.com",
       "source": "Google News · Kripto",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOVlFdkI4Z2JsTDJRbnB2dVVla3JkUEdmZ2dRMlJWc1lLai1NMDZYSVJtbURUMGZYVlc2VU55ajE3Wk9nemRQSktrYWxfQlNqOHExTTlvaXBiZkxUWV90Wk5FSkFCX2wxNDRoTWxsY3hkWF8wZTNRS2NEUGxvNHNsWFRZd1R5dFNvdnRlTmJ0amhaU1RQbGJmNHQ4S1doWm92RGNMakRHbm9aV0MxaktuZ29hdk1vaXR1MVBURkgwd1JzUUt2dnBNYnFkeGc?oc=5",
       "time": "2026-12-09T00:01:00+08:00"
@@ -433,7 +433,7 @@
       "time": "2026-12-10T15:25:35+08:00"
     }
   ],
-  "news_at": "2026-12-10T17:18:02.381459+08:00",
+  "news_at": "2026-12-10T17:33:32.400845+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
