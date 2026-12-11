@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:01:31.590446+08:00",
+  "generated_at": "2026-12-11T09:02:31.929163+08:00",
   "generated_at_tz": "Asia/Jakarta (WIB) bila dijalankan dengan TZ itu; lihat offset di atas",
   "source": "VPS Tencent Ubuntu-mwpZ 43.128.112.85 (read-only build)",
   "venues": {
@@ -106,10 +106,10 @@
         }
       ],
       "buy_floor_idr": 93658,
-      "_total_idr_from_log": 153832.0,
+      "_total_idr_from_log": 153897.0,
       "_cash_note": "Tidak ada field kas di positions_v2.json; kas IDR bebas diambil live dari API saldo Indodax oleh loop, bukan dari file ini.",
       "unrealized_idr": -3354.52,
-      "unrealized_at": "2026-12-11T09:01:31.589740+08:00"
+      "unrealized_at": "2026-12-11T09:02:31.928465+08:00"
     },
     "mexc": {
       "baseline_usdt": 2.396778491135,
@@ -127,11 +127,11 @@
           "opened": "2026-11-11T10:10:16+07:00",
           "qty": 121.55,
           "symbol": "FLOATUSDT",
-          "price": 0.000986,
-          "value_usd": 0.119848,
-          "value_idr": 2204.13,
-          "unrealized_idr": -17775.89,
-          "unrealized_pct": -89.13
+          "price": 0.000991,
+          "value_usd": 0.120456,
+          "value_idr": 2215.3,
+          "unrealized_idr": -17764.72,
+          "unrealized_pct": -89.08
         },
         {
           "entry_idr": 19980.01998001998,
@@ -142,20 +142,20 @@
           "opened": "2026-11-20T03:53:54+07:00",
           "qty": 1.7e-05,
           "symbol": "BTCUSDT",
-          "price": 47346.6,
-          "value_usd": 0.804892,
-          "value_idr": 14802.75,
-          "unrealized_idr": -5177.27,
-          "unrealized_pct": -24.03
+          "price": 47410.69,
+          "value_usd": 0.805982,
+          "value_idr": 14822.78,
+          "unrealized_idr": -5157.24,
+          "unrealized_pct": -23.93
         }
       ],
       "realized_idr": -6087.530147940009,
       "reserve_idr": 28339.75,
       "total_deposited_idr": 87212.53,
       "trades_count": 2,
-      "updated": "2026-12-11T08:00:47+07:00",
-      "unrealized_idr": -22953.16,
-      "unrealized_at": "2026-12-11T09:01:31.589740+08:00",
+      "updated": "2026-12-11T08:01:47+07:00",
+      "unrealized_idr": -22921.96,
+      "unrealized_at": "2026-12-11T09:02:31.928465+08:00",
       "usd_idr_used": 18390.967422842223
     },
     "pumpfun": {
@@ -185,7 +185,7 @@
       "reserve_idr": 36414.6,
       "total_deposited_idr": 96414.6,
       "trades_count": 6,
-      "updated": "2026-12-11T08:01:26+07:00"
+      "updated": "2026-12-11T08:02:27+07:00"
     },
     "fourmeme": {
       "_recon_20261113_stranded_token": "Token tersisa di dompet: 安全驾驶 (mint 0xB9B13aD28f451B6B3a6Cb82B9D7C9154a245ffff) saldo on-chain 1456.1310834735762 token (diterima 1501.1660654366767, pajak transfer 3 persen), nilai sekitar Rp630. Jual KS 12 Nov 16:58 dibatalkan sebelum broadcast (SALDO_TOKEN_KURANG), saldo di bawah minimum jual sehingga tidak bisa dijual. Realized dibetulkan ke -10000.00 (entry 9900.99 + fee 99.01, tx beli 0x7ac407438646b64f56bc774d12c7e5691d7e2e80d290b19da922fe763383ca10). Perbaikan ini hanya membetulkan catatan, tidak mengembalikan kerugian Rp10000 yang sudah terjadi.",
@@ -201,7 +201,7 @@
       "reserve_idr": 17303.59,
       "total_deposited_idr": 37303.59,
       "trades_count": 2,
-      "updated": "2026-12-11T08:01:18+07:00",
+      "updated": "2026-12-11T08:02:22+07:00",
       "unrealized_idr": 0.0
     },
     "clanker": {
@@ -217,7 +217,7 @@
       "reserve_idr": 26685.55,
       "total_deposited_idr": 36685.55,
       "trades_count": 1,
-      "updated": "2026-12-11T08:01:04+07:00",
+      "updated": "2026-12-11T08:02:08+07:00",
       "unrealized_idr": 0.0
     },
     "pluang": {
@@ -343,6 +343,12 @@
   },
   "news": [
     {
+      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "2026-12-11T08:55:47+08:00"
+    },
+    {
       "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -367,10 +373,34 @@
       "time": "2026-12-11T05:29:16+08:00"
     },
     {
-      "title": "US regulators push ahead with crypto rules before Democrats take control",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": "2026-12-11T05:14:54+08:00"
+      "title": "Bitcoin’s Struggles Raise a Key Question for Investors - Bloomberg",
+      "source": "Google News · Kripto",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOVlFdkI4Z2JsTDJRbnB2dVVla3JkUEdmZ2dRMlJWc1lLai1NMDZYSVJtbURUMGZYVlc2VU55ajE3Wk9nemRQSktrYWxfQlNqOHExTTlvaXBiZkxUWV90Wk5FSkFCX2wxNDRoTWxsY3hkWF8wZTNRS2NEUGxvNHNsWFRZd1R5dFNvdnRlTmJ0amhaU1RQbGJmNHQ4S1doWm92RGNMakRHbm9aV0MxaktuZ29hdk1vaXR1MVBURkgwd1JzUUt2dnBNYnFkeGc?oc=5",
+      "time": "2026-12-09T00:01:00+08:00"
+    },
+    {
+      "title": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next - Yahoo Finance",
+      "source": "Google News · Kripto",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY1pENWttSTBpcldBU0pIa0dBdk81d0pMV3FjWWRaQmQxR0hoV0M2WVRTZy02Qm51YlBPM3RmdDFuZzVzNHBES0psRFJuclg0ek5IaW5CRGw0N2JUaXZvRGt2MDE1UDlKVFA3bUtBUGM2NnVLX25xcFlWRC11MG5YeUZYN21UR1B1WW10Z21Nd1hHVHdOejNab0J3?oc=5",
+      "time": "2026-12-09T23:20:37+08:00"
+    },
+    {
+      "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge - CNBC",
+      "source": "Google News · Kripto",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGRtSUJ2YW0xZEpGZVV2aGxlUl9Vb040S2dKNHhVbjZGWTRZeDFUbmNiQjg1djl5UzhEdERNZHA5RjF3d2UtOW1FaGZ5RDcyRk5kVjdreDhzYS1mUC1UVjBMdi1peTkyR0N4MGNlYjNOa2xNRThma2QyZDljSndPUtIBhgFBVV95cUxNeEE4VkVsVnlrVUc1cXJOdVhDdWk4SDFiSXJ4b0kwTTBsMlh5X0s2Mzg1S2tlNmtWY2Y5N3c2NlZwOVBvN1QxT1c0Z0V2cmpRa3c0MDF1SXdJRWdhMkpLa2VlYm9MZkdSZldLSTczcUlYOFh5eUtuLVg5WU5MNGlCOGxRTERJdw?oc=5",
+      "time": "2026-12-10T20:01:45+08:00"
+    },
+    {
+      "title": "Bitcoin 'Shockwaves' Spark Cryptocurrency Implosion - Investor's Business Daily",
+      "source": "Google News · Kripto",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZGJJY0JjcUhuNnF0UWhHRXFuY0haVHZkR3luaHo0alA5S1BLeHAtLWlhVkhYLUJkS1RqTUtpU1c0V25sZzZmSHZzRkYyZ0l2Q1RXVWZwVGVrZGFuYnJxZHk5WFRvcVc1bHBtMjJpVy05TTNOMTVEMHJlSnhNOENVU3JDOC1NVXdzWFVfVXpGNXZFQTRPZnNvdUlRRVFPcVgy?oc=5",
+      "time": "2026-12-07T20:12:00+08:00"
+    },
+    {
+      "title": "Baltimore City files lawsuit against cryptocurrency kiosk companies - CBS News",
+      "source": "Google News · Kripto",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNF9YNHIyZnNFd2xZN2lzdzR4QWNnX3BDam4zTko0WDExWmxLWGdtWldhUG8zVmRTc25WelB1MXg1eGZRMEdpVHFFam1aSXpGRHNWMFNUbHoydTBYNzF4QURBRFJnaGpKYlh3WE5raHEtWDcxOE9pRWo4cVptSTMzRHJOQW54dnFoTms5U2MyVVowUDdvN2tMS0hfYnN6aDdCTk82MjduRWcxT3J3?oc=5",
+      "time": "2026-12-11T06:38:00+08:00"
     },
     {
       "title": "Stock Market on Dec. 10, 2026: Dow plunges almost 1,600 points, S&P 500 and Nasdaq end sharply lower as investors digest inflation data, Fed rate outlook and AI concerns — live updates - MarketWatch",
@@ -382,7 +412,7 @@
       "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
       "source": "Google News · Saham AS",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
-      "time": "2026-12-11T05:46:52+08:00"
+      "time": "2026-12-11T08:32:15+08:00"
     },
     {
       "title": "US Stocks Fall as Tech Selloff Spreads Across the Market - Morningstar",
@@ -391,19 +421,19 @@
       "time": "2026-12-11T06:34:22+08:00"
     },
     {
-      "title": "US stocks tumble on inflation, tech jitters - Semafor",
+      "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market - WSJ",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUzNnZnprZzV2NU1HdWlYdVRZOWVNWDdiMkctQ21ZcGtlbXBsZkloeU5Jd1lFTER5a2xOYTA1VWR6TUhLS2NmOWxkdVN5TkhPbF9VX1kxNUxBMS1yNXdkdFhqNlJMSXZVRjJpV21fZ0NvTnpaQ1AtYjdkTVp5emcxYm9nQ05Eb1FGRl92S1BGZw?oc=5",
-      "time": "2026-12-11T06:32:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0YxYUJkQXhGanNuMURsajNiQVdWcFplVmwybEFxajYwUTFRNXdSYjVZd3Jqa2RIY2ZFMlFiMVdJNWJZYnYtbDZ1bDhUOFdyVGpVZHlhX3kzZ2lEOG5HdG9OTnk0RWM0eUdrTkxmRVFhUDUxZ25ocHpsbm50dWhicnBsRFdiWms3aHB2bkZ0cmc4ckgyUVVlT09HUmZyeGtPbFN0X0NoaHJYWjBqNF9OTzM4MkRNd2VUZTJLZkgxQ0Jodw?oc=5",
+      "time": "2026-12-11T06:27:52+08:00"
     },
     {
-      "title": "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
+      "title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike - AFP.com",
       "source": "Google News · Saham AS",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkdySjZGMTc5eG0wdWRodEZKa3h3ek4xMFlldzlvWDFNYm5ILWUxZHdTT1ptSGJTVnFhQ2REeWR5Sl85VnJOYTZiVGFNSkloTHZYZWMtYnZ2S3BZblZrWHJiSHo5eUxLRWdsUDBfZWRRNVFodzJxZDBaYXNReGt5OXN2TTA?oc=5",
-      "time": "2026-12-11T01:22:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw?oc=5",
+      "time": "2026-12-10T06:03:03+08:00"
     }
   ],
-  "news_at": "2026-12-11T08:46:32.204425+08:00",
+  "news_at": "2026-12-11T09:02:02.832335+08:00",
   "notes": [
     "Indodax = TIMBUNAN (posisi rugi DITAHAN). Exit hanya TP + TRAIL hanya-untung; SL/KS auto-sell NONAKTIF. indodax-loop.service INACTIVE; loop yang jalan indodax-loop-v3-1.service ACTIVE (PID 820 saat cek 19:10 WIB). PID 1036041 tidak ada.",
     "Rp40.000 backup Indodax TERKUNCI (baseline Rp45.309), jangan dibelanjakan.",
